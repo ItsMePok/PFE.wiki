@@ -30,7 +30,7 @@ Nebula
 
 Ember Robe
 
-Cobalt Robe
+[Cobalt Robe](https://github.com/ItsMePok/PFE/wiki/Cobalt-Robe)
 
 Feather Robe
 
