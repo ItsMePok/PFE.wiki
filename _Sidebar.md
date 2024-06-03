@@ -1,15 +1,15 @@
 # [Armor](https://github.com/ItsMePok/PFE/wiki/Armor)
 
-Tools
+# [Tools](https://github.com/ItsMePok/PFE/wiki/Tools)
 
-Weapons
+# [Weapons](https://github.com/ItsMePok/PFE/wiki/Weapons)
 
-Items
+# [Items](https://github.com/ItsMePok/PFE/wiki/Items)
 
-Food
+# [Food](https://github.com/ItsMePok/PFE/wiki/Food)
 
-Ores
+# [Ores](https://github.com/ItsMePok/PFE/wiki/Ores)
 
-Blocks
+# [Blocks](https://github.com/ItsMePok/PFE/wiki/Blocks)
 
-Mobs
+# [Mobs](https://github.com/ItsMePok/PFE/wiki/Mobs)
