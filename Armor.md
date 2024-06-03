@@ -28,23 +28,23 @@ Nebula
 
 # Robes
 
-Ember Robe
+[Ember Robe](https://github.com/ItsMePok/PFE/wiki/Ember-Robe)
 
 [Cobalt Robe](https://github.com/ItsMePok/PFE/wiki/Cobalt-Robe)
 
-Feather Robe
+[Feather Robe](https://github.com/ItsMePok/PFE/wiki/Feather-Robe)
 
-Gluttony Robe
+[Gluttony Robe](https://github.com/ItsMePok/PFE/wiki/Gluttony-Robe)
 
-Hasted Robe
+[Hasted Robe](https://github.com/ItsMePok/PFE/wiki/Hasted-Robe)
 
-Heroic Robe
+[Heroic Robe](https://github.com/ItsMePok/PFE/wiki/Heroic-Robe)
 
-Shadow Robe
+[Shadow Robe](https://github.com/ItsMePok/PFE/wiki/Shadow-Robe)
 
-Springy Robe
+[Springy Robey](https://github.com/ItsMePok/PFE/wiki/Springy-Robey)
 
-Swift Robe
+[Swift Robe](https://github.com/ItsMePok/PFE/wiki/Swift-Robe)
 
 # Other Armor
 
