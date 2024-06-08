@@ -1,6 +1,6 @@
 # Full Armor Sets:
 
-Amethyst
+[Amethyst](https://github.com/ItsMePok/PFE/wiki/Amethyst-Armor)
 
 Onyx
 
