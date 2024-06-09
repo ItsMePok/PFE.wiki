@@ -1,8 +1,8 @@
 Welcome to the PFE wiki!
 
+This is still very much a work in progress most things a missing/unfinished
 
-
-This Wiki assumes PFE Version: 1.2.0 (not out yet)
+This Wiki assumes PFE Version: 1.2.0 (out soon)
 
 # Experiments Needed
 * Beta API
