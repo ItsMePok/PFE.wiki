@@ -7,6 +7,8 @@ Durability: **2000**
 
 Damage: **9**
 
+Mining Speed: **60**
+
 Enchant type: **Sword**
 
 Repairable with:
