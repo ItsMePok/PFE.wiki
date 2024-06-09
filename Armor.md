@@ -2,7 +2,7 @@
 
 [Amethyst](https://github.com/ItsMePok/PFE/wiki/Amethyst-Armor)
 
-Onyx
+[Onyx](https://github.com/ItsMePok/PFE/wiki/Onyx-Armor)
 
 Hellish
 
@@ -22,7 +22,7 @@ Galaxy
 
 Death
 
-Astral
+[Astral](https://github.com/ItsMePok/PFE/wiki/Astral-Armor)
 
 Nebula
 
