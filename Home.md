@@ -1,12 +1,14 @@
 Welcome to the PFE wiki!
 
-This is still very much a work in progress most things a missing/unfinished
+This is still very much a work in progress most things are missing/unfinished
 
 This Wiki assumes PFE Version: 1.2.0
 
 # Experiments Needed
 * Beta API
 
+Must be off:
+* Holiday Creator Features
 
 # Official PFE Links
 
