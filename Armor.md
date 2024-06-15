@@ -26,7 +26,7 @@
 
 [Nebula Armor](https://github.com/ItsMePok/PFE/wiki/Nebula-Armor)
 
-[Banished Armor](https://github.com/ItsMePok/PFE/wiki/Banished-Armror)
+[Banished Armor](https://github.com/ItsMePok/PFE/wiki/Banished-Armor)
 
 [Shade Armor](https://github.com/ItsMePok/PFE/wiki/Shade-Armor)
 
@@ -54,11 +54,11 @@
 
 # Other Armor
 
-Miner Helmet
+[Miner Helmet](https://github.com/ItsMePok/PFE/wiki/Miner-Helmet)
 
-Speed Boots
+[Speed Boots](https://github.com/ItsMePok/PFE/wiki/Speed-Boots)
 
-Knighting Helmet
+[Knightling Helmet](https://github.com/ItsMePok/PFE/wiki/Knightling-Helmet)
 
 # Cosmetics
 
