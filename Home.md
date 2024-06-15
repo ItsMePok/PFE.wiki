@@ -2,7 +2,7 @@ Welcome to the PFE wiki!
 
 This is still very much a work in progress most things a missing/unfinished
 
-This Wiki assumes PFE Version: 1.2.0 (out soon)
+This Wiki assumes PFE Version: 1.2.0
 
 # Experiments Needed
 * Beta API
