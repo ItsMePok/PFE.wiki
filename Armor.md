@@ -1,16 +1,16 @@
 # Full Armor Sets:
 
-[Amethyst](https://github.com/ItsMePok/PFE/wiki/Amethyst-Armor)
+[Amethyst Armor](https://github.com/ItsMePok/PFE/wiki/Amethyst-Armor)
 
-[Onyx](https://github.com/ItsMePok/PFE/wiki/Onyx-Armor)
+[Onyx Armor](https://github.com/ItsMePok/PFE/wiki/Onyx-Armor)
 
-Hellish
+[Hellish Armor](https://github.com/ItsMePok/PFE/wiki/Hellish-Armor)
 
-Holy
+[Holy Armor](https://github.com/ItsMePok/PFE/wiki/Holy-Armor)
 
-Demonic
+[Demonic Armor](https://github.com/ItsMePok/PFE/wiki/Demonic-Armor)
 
-Godly
+[Godly Armor](https://github.com/ItsMePok/PFE/wiki/Godly-Armor)
 
 Molten
 
@@ -22,9 +22,15 @@ Galaxy
 
 Death
 
-[Astral](https://github.com/ItsMePok/PFE/wiki/Astral-Armor)
+[Astral Armor](https://github.com/ItsMePok/PFE/wiki/Astral-Armor)
 
 Nebula
+
+Banished
+
+Shade
+
+Radium
 
 # Robes
 
