@@ -12,25 +12,25 @@
 
 [Godly Armor](https://github.com/ItsMePok/PFE/wiki/Godly-Armor)
 
-Molten
+[Molten Armor](https://github.com/ItsMePok/PFE/wiki/Molten-Armor)
 
-Medic
+[Medic Armor](https://github.com/ItsMePok/PFE/wiki/Medic-Armor)
 
-Void
+[Void Armor](https://github.com/ItsMePok/PFE/wiki/Void-Armor)
 
-Galaxy
+[Galaxy Armor](https://github.com/ItsMePok/PFE/wiki/Galaxy-Armor)
 
-Death
+[Death Armor](https://github.com/ItsMePok/PFE/wiki/Death-Armor)
 
 [Astral Armor](https://github.com/ItsMePok/PFE/wiki/Astral-Armor)
 
-Nebula
+[Nebula Armor](https://github.com/ItsMePok/PFE/wiki/Nebula-Armor)
 
-Banished
+[Banished Armor](https://github.com/ItsMePok/PFE/wiki/Banished-Armror)
 
-Shade
+[Shade Armor](https://github.com/ItsMePok/PFE/wiki/Shade-Armor)
 
-Radium
+[Shade Armor](https://github.com/ItsMePok/PFE/wiki/Radium-Armor)
 
 # Robes
 
