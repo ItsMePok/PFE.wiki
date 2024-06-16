@@ -40,8 +40,8 @@ Knockback Resistance: **50%**
 
 Repairable with:
 * **Repair Core**
-* **Medic Ingot**
-* **Medic Nugget**
+* **Death Ingot**
+* **Death Nugget**
 
 Trimmable: **Yes**
 
@@ -50,23 +50,24 @@ Identifier: **poke:death_leggings**
 
 Durability: **4300**
 
-Armor: **13**
+Armor: **21**
 
 Enchant type: **Leggings**
 
+Knockback Resistance: **50%**
 Repairable with:
 * **Repair Core**
-* **Medic Ingot**
-* **Medic Nugget**
+* **Death Ingot**
+* **Death Nugget**
 
 Trimmable: **Yes**
 
 ## Death Boots
 Identifier: **poke:death_boots**
 
-Durability: **4300**
+Durability: **4100**
 
-Armor: **10**
+Armor: **14**
 
 Enchant type: **Boots**
 
@@ -74,7 +75,7 @@ Knockback Resistance: **50%**
 
 Repairable with:
 * **Repair Core**
-* **Medic Ingot**
-* **Medic Nugget**
+* **Death Ingot**
+* **Death Nugget**
 
 Trimmable: **Yes**
