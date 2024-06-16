@@ -10,11 +10,13 @@ Set Radius Effects:
 
 
 ## Death Helmet
+![poke_death_helmet](https://github.com/ItsMePok/PFE/assets/136857747/65c12250-1a6f-41ae-be03-50bdab377488)
+
 Identifier: **poke:death_helmet**
 
-Durability: **4300**
+Durability: **4100**
 
-Armor: **10**
+Armor: **14**
 
 Enchant type: **Helmet**
 
@@ -22,17 +24,19 @@ Knockback Resistance: **50%**
 
 Repairable with:
 * **Repair Core**
-* **Medic Ingot**
-* **Medic Nugget**
+* **Death Ingot**
+* **Death Nugget**
 
 Trimmable: **Yes**
 
 ## Death Chestplate
+![poke_death_chestplate](https://github.com/ItsMePok/PFE/assets/136857747/b36ab366-a87d-4e88-b30b-5e502f56d6ee)
+
 Identifier: **poke:death_chestplate**
 
-Durability: **4300**
+Durability: **4100**
 
-Armor: **14**
+Armor: **22**
 
 Enchant type: **Chestplate**
 
@@ -46,15 +50,18 @@ Repairable with:
 Trimmable: **Yes**
 
 ## Death Leggings
+![poke_death_leggings](https://github.com/ItsMePok/PFE/assets/136857747/fcacec48-c507-4aa6-8b92-ce78b5562dbc)
+
 Identifier: **poke:death_leggings**
 
-Durability: **4300**
+Durability: **4100**
 
 Armor: **21**
 
 Enchant type: **Leggings**
 
 Knockback Resistance: **50%**
+
 Repairable with:
 * **Repair Core**
 * **Death Ingot**
@@ -63,6 +70,8 @@ Repairable with:
 Trimmable: **Yes**
 
 ## Death Boots
+![poke_death_boots](https://github.com/ItsMePok/PFE/assets/136857747/5b73ab3d-4299-4aed-a232-dfa8d0475400)
+
 Identifier: **poke:death_boots**
 
 Durability: **4100**
