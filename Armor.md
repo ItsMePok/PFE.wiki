@@ -62,7 +62,7 @@
 
 # Cosmetics
 
-Crown
+[Crown](https://github.com/ItsMePok/PFE/wiki/Crown)
 
 Armadillo Shell
 
