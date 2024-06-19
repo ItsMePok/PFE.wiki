@@ -19,4 +19,4 @@
 ## Ingots
 
 ## Misc
-* [Floppy Disk](https://github.com/ItsMePok/PFE/wiki/Floppy-Disk) -> [Listener Trophy](https://github.com/ItsMePok/PFE/wiki/Listener-Trophy)
+* [Floppy Disk](https://github.com/ItsMePok/PFE/wiki/Floppy-Disk)
