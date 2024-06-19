@@ -21,9 +21,9 @@ Repairable with:
 Trimmable: **Yes**
 
 ## Chestplate
+![poke_shadow_robe_chestplate](https://github.com/ItsMePok/PFE/assets/136857747/be091d70-4c23-4b53-9f27-1cc7c1253204)
 
 Identifier: **poke:shadow_robe_chestplate**
-![poke_shadow_robe_chestplate](https://github.com/ItsMePok/PFE/assets/136857747/be091d70-4c23-4b53-9f27-1cc7c1253204)
 
 Durability: **2400**
 
