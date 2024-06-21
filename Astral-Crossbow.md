@@ -10,15 +10,16 @@ Damage: **Based on the Arrow shot**
 Enchant type: **Flint & Steel** (Check Notes for more info)
 
 Repairable with:
-* **Repair Core**
-* **Astral Ingot**
-* **Astral Nugget**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
+* **[Astral Ingot](https://github.com/ItsMePok/PFE/wiki/Astral-Ingot)**
+* **[Astral Nugget](https://github.com/ItsMePok/PFE/wiki/Astral-Nugget)**
 
 Can Shoot:
-* **Galaxy Arrow**
-* **Void Arrow**
-* **Holy Arrow**
-* **Hellish Arrow**
+* **[Galaxy Arrow](https://github.com/ItsMePok/PFE/wiki/Galaxy-Arrow)**
+* **[Void Arrow](https://github.com/ItsMePok/PFE/wiki/Void-Arrow)**
+* **[Holy Arrow](https://github.com/ItsMePok/PFE/wiki/Holy-Arrow)**
+* **[Hellish Arrow](https://github.com/ItsMePok/PFE/wiki/Hellish-Arrow)**
+* **[Volt Arrow](https://github.com/ItsMePok/PFE/wiki/Volt-Arrow)**
 * **Vanilla Arrows**
 
 ### Notes: 
