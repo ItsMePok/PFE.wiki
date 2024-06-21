@@ -30,14 +30,14 @@
 * Holy Burstbow
 * Galaxy Burstbow
 ### Crossbows
-* Cobalt Crossbow
-* Hellish Crossbow
-* Godly Crossbow
-* Void Crossbow
+* [Cobalt Crossbow](https://github.com/ItsMePok/PFE/wiki/Cobalt-Crossbow)
+* [Hellish Crossbow](https://github.com/ItsMePok/PFE/wiki/Hellish-Crossbow)
+* [Godly Crossbow](https://github.com/ItsMePok/PFE/wiki/Godly-Crossbow)
+* [Void Crossbow](https://github.com/ItsMePok/PFE/wiki/Void-Crossbow)
 * [Astral Crossbow](https://github.com/ItsMePok/PFE/wiki/Astral-Crossbow)
 ### Arrows
-* Hellish Arrow
-* Holy Arrow
-* Galaxy Arrow
-* Void Arrow
-
+* [Hellish Arrow](https://github.com/ItsMePok/PFE/wiki/Hellish-Arrow)
+* [Holy Arrow](https://github.com/ItsMePok/PFE/wiki/Holy-Arrow)
+* [Galaxy Arrow](https://github.com/ItsMePok/PFE/wiki/Galaxy-Arrow)
+* [Void Arrow](https://github.com/ItsMePok/PFE/wiki/Void-Arrow)
+* [Volt Arrow](https://github.com/ItsMePok/PFE/wiki/Volt-Arrow)
