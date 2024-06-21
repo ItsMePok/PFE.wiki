@@ -14,7 +14,7 @@ Effects: **Strikes Lightning where it lands**
 Can be shot by:
 * [Striker](https://github.com/ItsMePok/PFE/wiki/Striker)
 * [Volt Ring](https://github.com/ItsMePok/PFE/wiki/Volt-Ring)
-* All PFE Crossbows
+* All PFE [Crossbows](https://github.com/ItsMePok/PFE/wiki/Weapons#crossbows)
 * All PFE Burstbows
 
 ### Obtaining:

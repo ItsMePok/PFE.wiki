@@ -10,7 +10,7 @@ Effects:
 * Gives the target Wither 4 for 10 seconds
 
 Can be shot by:
-* All PFE Crossbows
+* All PFE [Crossbows](https://github.com/ItsMePok/PFE/wiki/Weapons#crossbows)
 * All PFE Burstbows
 
 ### Obtaining:
