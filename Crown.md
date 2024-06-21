@@ -1,0 +1,17 @@
+## Crown
+
+Identifier: **poke:crown_helmet**
+
+Durability: **1650**
+
+Armor: **2**
+
+Enchant type: **Helmet**
+
+Repairable with:
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
+
+Trimmable: **No**
+
+### Obtaining:
+ * Sold by the the [Token Trader](https://github.com/ItsMePok/PFE/wiki/Token-Trader) for [5 Diamond Tokens](https://github.com/ItsMePok/PFE/wiki/Diamond-Token)
