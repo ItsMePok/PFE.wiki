@@ -1,4 +1,5 @@
 ## Galaxy Arrow
+![poke_galaxy_arrow](https://github.com/ItsMePok/PFE/assets/136857747/df8e95d2-c1e2-44fe-a1bb-6b1dd5ff2304)
 
 Item Identifier: **poke:galaxy_arrow**
 
