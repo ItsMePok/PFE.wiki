@@ -1,4 +1,5 @@
 ## Blaze Gem
+![poke_blaze_gem](https://github.com/ItsMePok/PFE/assets/136857747/ee393571-169f-41f2-b163-5eb8740d1c08)
 
 Item Identifier: **poke:blaze_gem**
 
