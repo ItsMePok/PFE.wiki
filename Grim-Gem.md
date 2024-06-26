@@ -1,4 +1,5 @@
 ## Grim Gem
+![poke_grim_gem](https://github.com/ItsMePok/PFE/assets/136857747/e6ab2077-9e8b-47ce-87f2-69a0ae561ace)
 
 Item Identifier: **poke:grim_gem**
 
