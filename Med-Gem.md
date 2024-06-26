@@ -1,4 +1,5 @@
 ## Med Gem
+![poke_med_gem](https://github.com/ItsMePok/PFE/assets/136857747/6cdf9cc1-d7a7-47a8-b4a6-c75f4985f4a9)
 
 Item Identifier: **poke:med_gem**
 
