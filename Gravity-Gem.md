@@ -1,4 +1,5 @@
 ## Gravity Gem
+![poke_gravity_gem](https://github.com/ItsMePok/PFE/assets/136857747/0d304ca1-2400-4a15-a78e-0a11e717ac09)
 
 Item Identifier: **poke:gravity_gem**
 
