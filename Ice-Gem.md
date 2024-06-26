@@ -1,4 +1,5 @@
 ## Ice Gem
+![poke_ice_gem](https://github.com/ItsMePok/PFE/assets/136857747/fc98eee0-dd3c-4d36-b7ec-bc8aa3422f35)
 
 Item Identifier: **poke:ice_gem**
 
