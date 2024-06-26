@@ -1,4 +1,5 @@
 ## Shadow Gem
+![poke_shadow_gem](https://github.com/ItsMePok/PFE/assets/136857747/bab8466b-d1b5-4d7c-874a-8c18e9415e3c)
 
 Item Identifier: **poke:shadow_gem**
 
