@@ -1,4 +1,5 @@
 ## Ore Gem
+![poke_ore_gem](https://github.com/ItsMePok/PFE/assets/136857747/b29fdfad-9e55-461c-acaa-276128fec53b)
 
 Item Identifier: **poke:ore_gem**
 
