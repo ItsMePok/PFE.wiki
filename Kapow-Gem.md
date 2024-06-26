@@ -1,4 +1,5 @@
 ## Kapow Gem
+![poke_kapow_gem](https://github.com/ItsMePok/PFE/assets/136857747/bba85ec9-ded6-4417-b9a4-ca5c35814cb6)
 
 Item Identifier: **poke:kapow_gem**
 
