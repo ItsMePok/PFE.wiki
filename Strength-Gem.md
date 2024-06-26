@@ -1,4 +1,5 @@
 ## Strength Gem
+![poke_strength_gem](https://github.com/ItsMePok/PFE/assets/136857747/7116d470-d9d7-4c0f-9ea0-afbb1825b136)
 
 Item Identifier: **poke:strength_gem**
 
