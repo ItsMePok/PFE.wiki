@@ -1,4 +1,5 @@
 ## Zeus Gem
+![poke_zeus_gem](https://github.com/ItsMePok/PFE/assets/136857747/ad5ce376-5f91-4753-824d-0db8164f93de)
 
 Item Identifier: **poke:zeus_gem**
 
