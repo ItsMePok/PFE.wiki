@@ -1,4 +1,5 @@
 ## Medic Haxel
+![poke_medic_haxel](https://github.com/ItsMePok/PFE/assets/136857747/42a5f36e-372c-46b8-b949-df7430ba5462)
 
 Identifier: **poke:medic_haxel**
 
