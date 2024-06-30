@@ -16,9 +16,15 @@ Mining Speed: **60**
 Enchant type: **Axe**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Amethyst Shard**
 
 Can Break:
 * **All PFE Blocks**
 * **All Survival Obtainable Vanilla Blocks**
+
+### Obtaining:
+* Crafted With:
+    * 1x **[Netherite Haxel](https://github.com/ItsMePok/PFE/wiki/Netherite-Haxel)**
+    * 4x **Amethyst Shard**
+    * 4x **Amethyst Block**
