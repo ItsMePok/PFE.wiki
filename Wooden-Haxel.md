@@ -1,4 +1,5 @@
 ## Wooden Haxel
+![poke_wooden_haxel](https://github.com/ItsMePok/PFE/assets/136857747/187ff92e-f048-471a-872e-ebb7498b8ebf)
 
 Identifier: **poke:wooden_haxel**
 
