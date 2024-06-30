@@ -1,4 +1,5 @@
 ## Gold Haxel
+![poke_gold_haxel](https://github.com/ItsMePok/PFE/assets/136857747/baac8c3d-0898-4274-a85f-071d9af3529b)
 
 Identifier: **poke:gold_haxel**
 
