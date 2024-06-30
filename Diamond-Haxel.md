@@ -1,4 +1,5 @@
 ## Diamond Haxel
+![poke_diamond_haxel](https://github.com/ItsMePok/PFE/assets/136857747/f68c6358-2870-4c8f-9143-746545071a10)
 
 Identifier: **poke:diamond_haxel**
 
