@@ -1,4 +1,5 @@
 ## Radium Haxel
+![poke_radium_haxel](https://github.com/ItsMePok/PFE/assets/136857747/1d19d0a5-ec3a-416f-bf83-9b24005a1e65)
 
 Identifier: **poke:radium_haxel**
 
