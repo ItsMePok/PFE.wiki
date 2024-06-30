@@ -1,4 +1,6 @@
 ## Death Haxel
+![poke_death_haxel](https://github.com/ItsMePok/PFE/assets/136857747/a99316e2-741f-4578-8618-d863cb63f21e)
+
 
 Identifier: **poke:death_haxel**
 
