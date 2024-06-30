@@ -1,4 +1,5 @@
 ## Emerald Haxel
+![poke_emerald_haxel](https://github.com/ItsMePok/PFE/assets/136857747/750a12ac-316b-4488-a71f-ffb504913f24)
 
 Identifier: **poke:emerald_haxel**
 
