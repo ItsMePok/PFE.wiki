@@ -1,4 +1,5 @@
 ## Galaxy Haxel
+![poke_galaxy_haxel](https://github.com/ItsMePok/PFE/assets/136857747/cdc5cdbf-41ed-424b-959b-f6fce9bccdc3)
 
 Identifier: **poke:galaxy_haxel**
 
