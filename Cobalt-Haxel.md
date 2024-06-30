@@ -1,4 +1,6 @@
 ## Cobalt Haxel
+![poke_cobalt_haxel](https://github.com/ItsMePok/PFE/assets/136857747/0f015069-aef0-434f-bfae-32d95569e99c)
+
 
 Identifier: **poke:cobalt_haxel**
 
