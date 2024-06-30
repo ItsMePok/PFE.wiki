@@ -1,4 +1,5 @@
 ## Netherite Haxel
+![poke_netherite_haxel](https://github.com/ItsMePok/PFE/assets/136857747/9730d9d1-bbdf-4495-aaf3-79d7c931af3e)
 
 Identifier: **poke:netherite_haxel**
 
