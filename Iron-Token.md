@@ -8,7 +8,7 @@ Identifier: **poke:iron_token**
 
 ### Obtaining:
 * Found in PFE Structures
-  * [Ruined Golem](https://github.com/ItsMePok/PFE/wiki/Ruined-Tower)
+  * [Ruined Tower](https://github.com/ItsMePok/PFE/wiki/Ruined-Tower)
   * [Abandoned Swampsite](https://github.com/ItsMePok/PFE/wiki/Abandoned-Swampsite)
   * [Abandoned Ship](https://github.com/ItsMePok/PFE/wiki/Abandoned-Ship)
   * [End Guard Tower](https://github.com/ItsMePok/PFE/wiki/End-Guard-Tower)
