@@ -9,7 +9,8 @@ Identifier: **poke:upgrade_core**
 ### Obtaining:
  * Sold by the [Token Trader](https://github.com/ItsMePok/PFE/wiki/Token-Trader) for 1 [Gold Token](https://github.com/ItsMePok/PFE/wiki/Gold-Token)
 
-### Used in:
+### Used in Crafting:
+#### Armor
 * [Amethyst Helmet](https://github.com/ItsMePok/PFE/wiki/Amethyst-Armor#amethyst-helmet)
 * [Amethyst Chestplate](https://github.com/ItsMePok/PFE/wiki/Amethyst-Armor#amethyst-chestplate)
 * [Amethyst Leggings](https://github.com/ItsMePok/PFE/wiki/Amethyst-Armor#amethyst-leggings)
@@ -40,9 +41,11 @@ Identifier: **poke:upgrade_core**
 * [Springy Robey Chestplate](https://github.com/ItsMePok/PFE/wiki/Springy-Robey#chestplate)
 * [Swift Robe Helmet](https://github.com/ItsMePok/PFE/wiki/Swift-Robe#helmet)
 * [Swift Robe Chestplate](https://github.com/ItsMePok/PFE/wiki/Swift-Robe#chestplate)
+#### Blocks
 * [Calibrated Block Breaker](https://github.com/ItsMePok/PFE/wiki/Calibrated-Block-Breaker)
-* [Cobalt Haxel]()
-* [Shade Haxel]()
+#### Items
+* [Cobalt Haxel](https://github.com/ItsMePok/PFE/wiki/Cobalt-Haxel)
+* [Shade Haxel](https://github.com/ItsMePok/PFE/wiki/Shade-Haxel)
 * [Amethyst Upgrader]()
 * [Coal Upgrader]()
 * [Cobalt Upgrader]()
