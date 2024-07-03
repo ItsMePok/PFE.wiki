@@ -4,7 +4,7 @@
 Identifier: **poke:copper_token**
 
 ### Usage:
- * Used with trading with the [Traders](https://github.com/ItsMePok/PFE/wiki/Traders)
+ * Used with trading with the [Traders](https://github.com/ItsMePok/PFE/wiki/Mobs#traders)
 
 ### Obtaining:
 * Found in PFE Structures
