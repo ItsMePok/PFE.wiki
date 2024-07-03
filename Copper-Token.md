@@ -8,7 +8,7 @@ Identifier: **poke:copper_token**
 
 ### Obtaining:
 * Found in PFE Structures
-  * [Ruined Golem](https://github.com/ItsMePok/PFE/wiki/Ruined-Tower)
+  * [Ruined Tower](https://github.com/ItsMePok/PFE/wiki/Ruined-Tower)
   * [Abandoned Swampsite](https://github.com/ItsMePok/PFE/wiki/Abandoned-Swampsite)
   * [Abandoned Ship](https://github.com/ItsMePok/PFE/wiki/Abandoned-Ship)
   * [End Guard Tower](https://github.com/ItsMePok/PFE/wiki/End-Guard-Tower)
@@ -21,3 +21,5 @@ Identifier: **poke:copper_token**
   * [Knightling](https://github.com/ItsMePok/PFE/wiki/Knightling)
   * [Furnace Golem](https://github.com/ItsMePok/PFE/wiki/Furnace-Golem)
   * [Sparky](https://github.com/ItsMePok/PFE/wiki/Sparky)
+* Exchanging tokens with:
+  * [Token Trader](https://github.com/ItsMePok/PFE/wiki/Token-Trader)
