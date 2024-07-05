@@ -32,8 +32,6 @@ Identifier: **poke:platinum_upgrade_core**
 * [Void Leggings](https://github.com/ItsMePok/PFE/wiki/Void-Armor#void-leggings)
 * [Void Boots](https://github.com/ItsMePok/PFE/wiki/Void-Armor#void-boots)
 
-#### Blocks
-* [Cobbler](https://github.com/ItsMePok/PFE/wiki/Cobbler)
 #### Items
 * [Astral Haxel](https://github.com/ItsMePok/PFE/wiki/Astral-Haxel)
 * [Death Haxel](https://github.com/ItsMePok/PFE/wiki/Death-Haxel)
