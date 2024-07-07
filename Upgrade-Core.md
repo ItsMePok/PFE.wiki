@@ -8,6 +8,7 @@ Identifier: **poke:upgrade_core**
 
 ### Obtaining:
  * Sold by the [Token Trader](https://github.com/ItsMePok/PFE/wiki/Token-Trader) for 1 [Gold Token](https://github.com/ItsMePok/PFE/wiki/Gold-Token)
+ * Sold by the [Shopkeeper](https://github.com/ItsMePok/PFE/wiki/Shopkeeper) for 1 [Banished Star x4](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x4)
 
 ### Used in Crafting:
 #### Armor
