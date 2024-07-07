@@ -8,6 +8,7 @@ Identifier: **poke:platinum_upgrade_core**
 
 ### Obtaining:
  * Sold by the [Token Trader](https://github.com/ItsMePok/PFE/wiki/Token-Trader) for 1 [Diamond Token](https://github.com/ItsMePok/PFE/wiki/Diamond-Token)
+* Sold by the [Shopkeeper](https://github.com/ItsMePok/PFE/wiki/Shopkeeper) for 1 [Banished Star x8](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x8)
  * Found in the [Abandoned Ship](https://github.com/ItsMePok/PFE/wiki/Abandoned-Ship)
 ### Used in Crafting:
 #### Armor
