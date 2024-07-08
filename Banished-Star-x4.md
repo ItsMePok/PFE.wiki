@@ -1,4 +1,5 @@
 ## Banished Star x4
+![poke_banished_star_x4](https://github.com/ItsMePok/PFE/assets/136857747/fe59da80-6212-4204-9d12-39e0bdbc55ff)
 
 Identifier: **poke:banished_star_x4**
 
