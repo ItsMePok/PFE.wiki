@@ -7,7 +7,7 @@ Identifier: **poke:banished_star_x8**
 * Used in Crafting:
   * [Banished Star x9](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x9)
 * [Shopkeeper](https://github.com/ItsMePok/PFE/wiki/Shopkeeper) Trade:
-  * [Banished Star x8](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x85) -> [Platinum Upgrade Core](https://github.com/ItsMePok/PFE/wiki/Platinum-Upgrade-Core)
+  * [Banished Star x8](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x8) -> [Platinum Upgrade Core](https://github.com/ItsMePok/PFE/wiki/Platinum-Upgrade-Core)
 
 ### Obtaining:
 * Crafted with:
