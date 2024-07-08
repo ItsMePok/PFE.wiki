@@ -13,11 +13,6 @@
 * [Diamond Token](https://github.com/ItsMePok/PFE/wiki/Diamond-Token)
 * [Platinum Token](https://github.com/ItsMePok/PFE/wiki/Platinum-Token)
 
-## Cassettes
-* [Cassette - Galactic March](https://github.com/ItsMePok/PFE/wiki/Cassette-Galactic-March)
-
-## Ingots
-
 ## Gems
 * [Aqua Gem](https://github.com/ItsMePok/PFE/wiki/Aqua-Gem)
 * [Arrow Gem](https://github.com/ItsMePok/PFE/wiki/Arrow-Gem)
@@ -39,5 +34,23 @@
 * [Volt Gem](https://github.com/ItsMePok/PFE/wiki/Volt-Gem)
 * [Zeus Gem](https://github.com/ItsMePok/PFE/wiki/Zeus-Gem)
 
+## Ingots
+
+## Banished Stars
+* [Banished Star](https://github.com/ItsMePok/PFE/wiki/Banished-Star)
+* [Banished Star x2](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x2)
+* [Banished Star x3](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x3)
+* [Banished Star x4](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x4)
+* [Banished Star x5](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x5)
+* [Banished Star x6](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x6)
+* [Banished Star x7](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x7)
+* [Banished Star x8](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x8)
+* [Banished Star x9](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x9)
+* [Banished Star x10](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x10)
+
 ## Misc
 * [Floppy Disk](https://github.com/ItsMePok/PFE/wiki/Floppy-Disk)
+* [Nebula Core](https://github.com/ItsMePok/PFE/wiki/Nebula-Core)
+
+## Cassettes
+* [Cassette - Galactic March](https://github.com/ItsMePok/PFE/wiki/Cassette-Galactic-March)
