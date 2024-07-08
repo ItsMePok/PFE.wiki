@@ -4,8 +4,10 @@
 Identifier: **poke:banished_star_x6**
 
 ### Usage:
-* Used in Crafting:ban_hammer_shaft
+* Used in Crafting:
   * [Banished Star x7](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x7)
+  * [Ban Hammer Shaft](https://github.com/ItsMePok/PFE/wiki/Ban-Hammer-Shaft)
+  * [Ban Hammer Head](https://github.com/ItsMePok/PFE/wiki/Ban-Hammer-Head)
 * [Shopkeeper](https://github.com/ItsMePok/PFE/wiki/Shopkeeper) Trade:
   * [Banished Star x6](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x6) -> [Cassette - Aria Math](https://github.com/ItsMePok/PFE/wiki/Cassette-AriaMath)
 
