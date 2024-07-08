@@ -7,7 +7,7 @@ Identifier: **poke:shopkeeper**
  * [Banished Star x3](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x3) -> [Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)
  * [Banished Star x4](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x4) -> [Upgrade Core](https://github.com/ItsMePok/PFE/wiki/Upgrade-Core)
  * [Banished Star x7](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x7) -> [Diamond Upgrade Core](https://github.com/ItsMePok/PFE/wiki/Diamond-Upgrade-Core)
- * [Banished Star x8](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x85) -> [Platinum Upgrade Core](https://github.com/ItsMePok/PFE/wiki/Platinum-Upgrade-Core)
+ * [Banished Star x8](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x8) -> [Platinum Upgrade Core](https://github.com/ItsMePok/PFE/wiki/Platinum-Upgrade-Core)
 
 #### Ores
  * [Banished Star x2](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x2) -> [Raw Cobalt](https://github.com/ItsMePok/PFE/wiki/Raw-Cobalt)
