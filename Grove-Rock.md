@@ -1,4 +1,5 @@
 ## Grove Rock
+![grove_rock](https://github.com/ItsMePok/PFE/assets/136857747/3fa2dbf2-115a-417e-9c32-0c3e889c8269)
 
 **Structure identifier:**
 * poke:grove_rock
@@ -29,17 +30,21 @@
 (8-16 of these ↓)
 |Item|Amount|Weight|
 |--|--|--|
+|Mossy Cobblestone|1|3|
+|Pink Petals|1|5|
+|Bone|1|5|
 |[Turnip](https://github.com/ItsMePok/PFE/wiki/Turnip)|1|6|
 |[Smoked Beetroot](https://github.com/ItsMePok/PFE/wiki/Smoked-Beetroot)|1|6|
-|[Farm Quest](https://github.com/ItsMePok/PFE/wiki/Farm-Quest)|1|6|
-
+|String|1|6|
+|Moss Block|1|6|
+|[Farm Quest](https://github.com/ItsMePok/PFE/wiki/Farm-Quest)|1|1|
 |Empty|-|15|
 
 (5 of these ↓)
 |Item|Amount|Weight|
 |--|--|--|
-|[Copper Token](https://github.com/ItsMePok/PFE/wiki/Copper-Token)|1|20|
 |[Iron Token](https://github.com/ItsMePok/PFE/wiki/Iron-Token)|1|15|
+|[Copper Token](https://github.com/ItsMePok/PFE/wiki/Copper-Token)|1|20|
 |Empty|-|50|
 
 ## In-game Screenshots:
