@@ -1,15 +1,19 @@
-# [Armor](https://github.com/ItsMePok/PFE/wiki/Armor)
+# Categories:
 
-# [Tools](https://github.com/ItsMePok/PFE/wiki/Tools)
+## [Armor](https://github.com/ItsMePok/PFE/wiki/Armor)
 
-# [Weapons](https://github.com/ItsMePok/PFE/wiki/Weapons)
+## [Tools](https://github.com/ItsMePok/PFE/wiki/Tools)
 
-# [Items](https://github.com/ItsMePok/PFE/wiki/Items)
+## [Weapons](https://github.com/ItsMePok/PFE/wiki/Weapons)
 
-# [Food](https://github.com/ItsMePok/PFE/wiki/Food)
+## [Items](https://github.com/ItsMePok/PFE/wiki/Items)
 
-# [Ores](https://github.com/ItsMePok/PFE/wiki/Ores)
+## [Food](https://github.com/ItsMePok/PFE/wiki/Food)
 
-# [Blocks](https://github.com/ItsMePok/PFE/wiki/Blocks)
+## [Ores](https://github.com/ItsMePok/PFE/wiki/Ores)
 
-# [Mobs](https://github.com/ItsMePok/PFE/wiki/Mobs)
+## [Blocks](https://github.com/ItsMePok/PFE/wiki/Blocks)
+
+## [Mobs](https://github.com/ItsMePok/PFE/wiki/Mobs)
+
+## [Structures](https://github.com/ItsMePok/PFE/wiki/Structures)
