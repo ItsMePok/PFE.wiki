@@ -114,7 +114,7 @@
 
 |Config|Vaule|
 |--|--|
-|Mob|[Sculk Enderman](https://github.com/ItsMePok/PFE/wiki/Sculk-Endernab)|
+|Mob|[Sculk Enderman](https://github.com/ItsMePok/PFE/wiki/Sculk-Enderman)|
 |Total Mobs|6 (+2 Per each additional player)|
 |Cooldown|30 Minutes|
 
