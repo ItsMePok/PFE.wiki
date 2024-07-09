@@ -1,7 +1,8 @@
 ## Ruined Tower
 ![ruined_tower](https://github.com/ItsMePok/PFE/assets/136857747/e279d8b6-9df9-40ca-a3b2-313b76087e69)
 
-**Structure identifier:** "poke:ruined_tower"
+**Structure identifier:**
+* poke:ruined_tower
 
 ## Generation
 > [!IMPORTANT]
@@ -21,7 +22,7 @@
 |Item|Amount|Weight|
 |--|--|--|
 |Book: Travel Log 1|1|Guarenteed|
-|Book:Only Cobblestone|1|Guarenteed|
+|Book: Only Cobblestone|1|Guarenteed|
 
 (1 of these ↓)
 |Item|Amount|Weight|
@@ -114,7 +115,7 @@
 |Config|Vaule|
 |--|--|
 |Mob|[Sculk Enderman](https://github.com/ItsMePok/PFE/wiki/Sculk-Endernab)|
-|Total Mobs|6 (+2 Per each player)|
+|Total Mobs|6 (+2 Per each additional player)|
 |Cooldown|30 Minutes|
 
 > [!NOTE]
@@ -125,15 +126,14 @@
 (1 of these if not ominous ↓)
 |Item|Amount|Weight|
 |--|--|--|
-|Ruin Key|1|1|
-|Copper Token|3-6|1|
+|[Ruin Key](https://github.com/ItsMePok/PFE/wiki/Ruin-Key)|1|1|
+|[Copper Token](https://github.com/ItsMePok/PFE/wiki/Copper-Token)|3-6|1|
 
 (1 of these if ominous ↓)
 |Item|Amount|Weight|
 |--|--|--|
-|Ruin Key|1|1|
-|Iron Token|2-7|1|
-
+|[Ruin Key](https://github.com/ItsMePok/PFE/wiki/Ruin-Key)|1|1|
+|[Iron Token](https://github.com/ItsMePok/PFE/wiki/Iron-Token)|2-7|1|
 ***
 
 ### In-game Screenshots:
