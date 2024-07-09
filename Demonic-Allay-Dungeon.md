@@ -17,7 +17,7 @@
 
 > [!NOTE]
 > The Trial Spawners have an ominous variant, it can be triggered with the Trial Omen effect
-
+> 
 > Minecraft wiki link for more info: https://minecraft.wiki/w/Trial_Omen
 
 |Config|Vaule|
