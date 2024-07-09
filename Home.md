@@ -21,3 +21,8 @@ https://www.curseforge.com/minecraft-bedrock/addons/pfe
 https://mcpedl.com/pfe/
 ### ModBay:
 https://modbay.org/mods/372-pokes-fantasy-expansion.html
+### Discord Server:
+https://discord.gg/PbkBYcExmN
+
+_you can also dm me on discord: itsmepok_
+
