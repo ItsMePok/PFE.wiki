@@ -30,7 +30,7 @@
 
 [Shade Armor](https://github.com/ItsMePok/PFE/wiki/Shade-Armor)
 
-[Shade Armor](https://github.com/ItsMePok/PFE/wiki/Radium-Armor)
+[Radium Armor](https://github.com/ItsMePok/PFE/wiki/Radium-Armor)
 
 # Robes
 
