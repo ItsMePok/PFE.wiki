@@ -51,6 +51,9 @@
 ## Misc
 * [Floppy Disk](https://github.com/ItsMePok/PFE/wiki/Floppy-Disk)
 * [Nebula Core](https://github.com/ItsMePok/PFE/wiki/Nebula-Core)
+* [Ban Hammer Grip](https://github.com/ItsMePok/PFE/wiki/Ban-Hammer-Grip)
+* [Ban Hammer Shaft](https://github.com/ItsMePok/PFE/wiki/Ban-Hammer-Shaft)
+* [Ban Hammer Head](https://github.com/ItsMePok/PFE/wiki/Ban-Hammer-Head)
 
 ## Cassettes
 * [Cassette - Galactic March](https://github.com/ItsMePok/PFE/wiki/Cassette-Galactic-March)
