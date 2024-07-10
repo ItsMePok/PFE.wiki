@@ -16,7 +16,7 @@
 
 > [!NOTE]
 > A higher weight makes it more likely to be selected from that pool
-### **Barrel 2:**
+### **Barrel:**
 
 (3 of these ↓)
 |Item|Amount|Weight|
