@@ -1,5 +1,5 @@
 ## Ban Hammer Head
-![poke_ban_hammer_head](https://github.com/ItsMePok/PFE/assets/136857747/f7e70444-1ee3-43b5-b3ef-b0d5511d989d)
+![poke_ban_hammer_head](https://github.com/ItsMePok/PFE/assets/136857747/ed85781c-47db-4eea-8592-f3065578032e)
 
 Identifier: **poke:ban_hammer_head**
 
