@@ -27,31 +27,44 @@ Identifier: **poke:banished_star**
 
 ### Un-Crafting
 * Depending on the slot of the crafting table you can get different resources when Un-Crafting
+> [!NOTE]
+> * Un-Crafting the following will always give 9
+> 
+> * Un-Crafting the Banished Star requires it to be placed in a specific slot depending on the resource
 
 **Cobblestone**:
-
-![Uncrafting Banished Star to Cobblestone](https://github.com/ItsMePok/PFE/assets/136857747/6d7021d8-0090-40cc-ae9e-976130c03220)
-
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|[![poke_banished_star](https://github.com/ItsMePok/PFE/assets/136857747/99a7c0b7-2014-4f8a-9095-0d46adb54b56)](https://github.com/ItsMePok/PFE/wiki/Banished-Star)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)| 
+|---|---|---|
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
 ***
 
 **Cobbled Deepslate**:
-
-![Screenshot 2024-07-08 145501](https://github.com/ItsMePok/PFE/assets/136857747/54f85f39-58f9-4377-9b04-30fd6d683c96)
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)| 
+|---|---|---|
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
+|[![poke_banished_star](https://github.com/ItsMePok/PFE/assets/136857747/99a7c0b7-2014-4f8a-9095-0d46adb54b56)](https://github.com/ItsMePok/PFE/wiki/Banished-Star)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
 
 ***
 
 **Netherrack**:
-
-![Screenshot 2024-07-08 145430](https://github.com/ItsMePok/PFE/assets/136857747/c041b414-e29d-4789-b4d8-a9d29861e838)
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)| 
+|---|---|---|
+|[![poke_banished_star](https://github.com/ItsMePok/PFE/assets/136857747/99a7c0b7-2014-4f8a-9095-0d46adb54b56)](https://github.com/ItsMePok/PFE/wiki/Banished-Star)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
 
 ***
 
 **Blackstone**:
-
-![Screenshot 2024-07-08 145451](https://github.com/ItsMePok/PFE/assets/136857747/057fcd9a-4e32-4019-9042-9911e3f67f55)
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)| 
+|---|---|---|
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|[![poke_banished_star](https://github.com/ItsMePok/PFE/assets/136857747/99a7c0b7-2014-4f8a-9095-0d46adb54b56)](https://github.com/ItsMePok/PFE/wiki/Banished-Star)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
 
 ***
 
 **Endstone**:
-
-![Screenshot 2024-07-08 145512](https://github.com/ItsMePok/PFE/assets/136857747/bae46877-9ee1-45be-91c7-1bb82cfda1bd)
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)| 
+|---|---|---|
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|[![poke_banished_star](https://github.com/ItsMePok/PFE/assets/136857747/99a7c0b7-2014-4f8a-9095-0d46adb54b56)](https://github.com/ItsMePok/PFE/wiki/Banished-Star)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
