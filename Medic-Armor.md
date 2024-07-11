@@ -21,7 +21,7 @@ Armor: **10**
 Enchant type: **Helmet**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Medic Ingot**
 * **Medic Nugget**
 
@@ -39,7 +39,7 @@ Armor: **14**
 Enchant type: **Chestplate**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Medic Ingot**
 * **Medic Nugget**
 
@@ -57,7 +57,7 @@ Armor: **13**
 Enchant type: **Leggings**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Medic Ingot**
 * **Medic Nugget**
 
@@ -75,7 +75,7 @@ Armor: **10**
 Enchant type: **Boots**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Medic Ingot**
 * **Medic Nugget**
 

@@ -13,7 +13,7 @@ Armor: **6**
 Enchant type: **Boots**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Diamond**
 
 Trimmable: **No**

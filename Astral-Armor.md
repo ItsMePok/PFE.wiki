@@ -19,7 +19,7 @@ Armor: **13**
 Enchant type: **Helmet**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Astral Ingot**
 * **Astral Nugget**
 
@@ -37,7 +37,7 @@ Armor: **19**
 Enchant type: **Chestplate**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Astral Ingot**
 * **Astral Nugget**
 
@@ -55,7 +55,7 @@ Armor: **18**
 Enchant type: **Leggings**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Astral Ingot**
 * **Astral Nugget**
 
@@ -73,7 +73,7 @@ Armor: **12**
 Enchant type: **Boots**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Astral Ingot**
 * **Astral Nugget**
 

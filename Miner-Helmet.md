@@ -13,7 +13,7 @@ Armor: **2**
 Enchant type: **Helmet**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Plastic**
 
 Trimmable: **No**

@@ -17,7 +17,7 @@ Armor: **8**
 Enchant type: **Helmet**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Hellish Ingot**
 
 Trimmable: **Yes but texture support is not available yet**
@@ -34,7 +34,7 @@ Armor: **13**
 Enchant type: **Chestplate**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Hellish Ingot**
 
 Trimmable: **Yes but texture support is not available yet**
@@ -51,7 +51,7 @@ Armor: **12**
 Enchant type: **Leggings**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Hellish Ingot**
 
 Trimmable: **Yes**
@@ -68,7 +68,7 @@ Armor: **7**
 Enchant type: **Boots**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Hellish Ingot**
 
 Trimmable: **Yes**

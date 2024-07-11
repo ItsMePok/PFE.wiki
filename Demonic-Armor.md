@@ -18,7 +18,7 @@ Armor: **9**
 Enchant type: **Helmet**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Demonic Ingot**
 
 Trimmable: **Yes but texture support is not available yet**
@@ -35,7 +35,7 @@ Armor: **17**
 Enchant type: **Chestplate**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Demonic Ingot**
 
 Trimmable: **Yes but texture support is not available yet**
@@ -52,7 +52,7 @@ Armor: **15**
 Enchant type: **Leggings**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Demonic Ingot**
 
 Trimmable: **Yes but texture support is not available yet**
@@ -69,7 +69,7 @@ Armor: **8**
 Enchant type: **Boots**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Demonic Ingot**
 
 Trimmable: **Yes but texture support is not available yet**

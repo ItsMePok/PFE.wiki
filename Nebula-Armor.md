@@ -24,7 +24,7 @@ Knockback Resistance: **100%**
 Enchant type: **Helmet**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Nebula Ingot**
 
 Trimmable: **Yes but texture support is not available yet**
@@ -43,7 +43,7 @@ Knockback Resistance: **100%**
 Enchant type: **Chestplate**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Nebula Ingot**
 
 Trimmable: **Yes but texture support is not available yet**
@@ -62,7 +62,7 @@ Knockback Resistance: **100%**
 Enchant type: **Leggings**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Nebula Ingot**
 
 Trimmable: **Yes but texture support is not available yet**
@@ -81,7 +81,7 @@ Knockback Resistance: **100%**
 Enchant type: **Boots**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **Nebula Ingot**
 
 Trimmable: **Yes but texture support is not available yet**
