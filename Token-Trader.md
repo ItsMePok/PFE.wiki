@@ -42,6 +42,8 @@ Identifier: **poke:token_trader**
 
 Usage: **Spawns the [Token Trader](https://github.com/ItsMePok/PFE/wiki/Token-Trader)**
 
-Crafting Ingredients:
-* 4 Copper Ingots
-* 1 Egg
+### Recipe:
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|[![Copper Ingot](https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410&format=original)](https://minecraft.wiki/w/Copper_Ingot)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
+|---|---|---|
+|[![Copper Ingot](https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410&format=original)](https://minecraft.wiki/w/Copper_Ingot)|[![Egg](https://minecraft.wiki/images/Egg_JE2_BE2.png?495d9&format=original)](https://minecraft.wiki/w/Egg)|[![Copper Ingot](https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410&format=original)](https://minecraft.wiki/w/Copper_Ingot)|
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|[![Copper Ingot](https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410&format=original)](https://minecraft.wiki/w/Copper_Ingot)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
