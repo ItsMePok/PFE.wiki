@@ -32,5 +32,7 @@ Identifier: **poke:shopkeeper**
 Usage: **Spawns the [Shopkeeper](https://github.com/ItsMePok/PFE/wiki/Shopkeeper)**
 
 Crafting Ingredients:
-* 4x [Banished Star](https://github.com/ItsMePok/PFE/wiki/Banished-Star)
-* 1 Egg
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|[![poke_banished_star](https://github.com/ItsMePok/PFE/assets/136857747/99a7c0b7-2014-4f8a-9095-0d46adb54b56)](https://github.com/ItsMePok/PFE/wiki/Banished-Star)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
+|---|---|---|
+|[![poke_banished_star](https://github.com/ItsMePok/PFE/assets/136857747/99a7c0b7-2014-4f8a-9095-0d46adb54b56)](https://github.com/ItsMePok/PFE/wiki/Banished-Star)|[![Egg](https://minecraft.wiki/images/Egg_JE2_BE2.png?495d9&format=original)](https://minecraft.wiki/w/Egg)|[![poke_banished_star](https://github.com/ItsMePok/PFE/assets/136857747/99a7c0b7-2014-4f8a-9095-0d46adb54b56)](https://github.com/ItsMePok/PFE/wiki/Banished-Star)|
+|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|[![poke_banished_star](https://github.com/ItsMePok/PFE/assets/136857747/99a7c0b7-2014-4f8a-9095-0d46adb54b56)](https://github.com/ItsMePok/PFE/wiki/Banished-Star)|![empty](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)|
