@@ -30,6 +30,7 @@
 * Holy Burstbow
 * Galaxy Burstbow
 ### Crossbows
+* [Honey Crossbow](https://github.com/ItsMePok/PFE/wiki/Honey-Crossbow)
 * [Cobalt Crossbow](https://github.com/ItsMePok/PFE/wiki/Cobalt-Crossbow)
 * [Hellish Crossbow](https://github.com/ItsMePok/PFE/wiki/Hellish-Crossbow)
 * [Godly Crossbow](https://github.com/ItsMePok/PFE/wiki/Godly-Crossbow)
