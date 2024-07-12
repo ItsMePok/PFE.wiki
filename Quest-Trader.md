@@ -1,4 +1,5 @@
 ## Quest Trader
+![poke quest trader](https://github.com/user-attachments/assets/39e64b4f-1c78-47f0-84d3-56321cee9e2f)
 
 Identifier: **poke:quest_trader**
 ### Trades:
@@ -14,6 +15,7 @@ Identifier: **poke:quest_trader**
    * [Iron Token](https://github.com/ItsMePok/PFE/wiki/Iron-Token) -> [Quest Trader](https://github.com/ItsMePok/PFE/wiki/Quest-Trader)
 
 ## Quest Trader Spawn Egg
+![poke_spawn_quest_trader](https://github.com/user-attachments/assets/30ef4637-a970-4ab3-a916-cab0111aca3e)
 
 Usage: **Spawns the [Quest Trader](https://github.com/ItsMePok/PFE/wiki/Quest-Trader)**
 
