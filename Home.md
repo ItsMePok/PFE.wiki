@@ -4,7 +4,7 @@ This is still very much a work in progress most things are missing/unfinished
 
 (If a link takes you back here it's because the page does not yet exist)
 
-This Wiki assumes PFE Version: 1.2.0.x
+This Wiki assumes PFE Version: 1.2.1.x
 
 # Experiments Needed
 Must be on:
