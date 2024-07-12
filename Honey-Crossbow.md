@@ -1,5 +1,5 @@
 ## Honey Crossbow
-![Honeycomb](https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff&format=original)
+![poke_honey_crossbow](https://github.com/user-attachments/assets/6ad3e2f1-1e81-47e3-9cbf-8d38e1bd9bea)
 
 Identifier: **poke:honey_crossbow**
 
