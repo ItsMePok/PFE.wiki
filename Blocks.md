@@ -8,5 +8,5 @@
 * [Calibrated Block Breaker](https://github.com/ItsMePok/PFE/wiki/Calibrated-Block-Breaker)
 * [Duster](https://github.com/ItsMePok/PFE/wiki/Duster)
 * [Dirter](https://github.com/ItsMePok/PFE/wiki/Dirter)
-* [Cobbler](https://github.com/ItsMePok/PFE/wiki/Phantomic-Conduit)
+* [Phantomic Conduit](https://github.com/ItsMePok/PFE/wiki/Phantomic-Conduit)
 * [Demonic Allay Conduit](https://github.com/ItsMePok/PFE/wiki/Demonic-Allay-Conduit)
