@@ -424,7 +424,7 @@
 			<li><span style="color: rgb(224,62,45);"><b>Holiday Creator Features must be OFF</b></span></li>
 		</ul>
 		<p><i>(PFE v1.1.9 still supports HCF)</i></p>
-		<h3>Changelog:</h3>
+		<h4>Changelog:</h4>
 		<p><b>Items &amp; Armor:</b></p>
 		<ul>
 			<li>Added Purifier</li>
@@ -529,7 +529,7 @@
 			<li><span style="color: rgb(224,62,45);"><b>Holiday Creator Features must be OFF</b></span></li>
 		</ul>
 		<p><i>(PFE v1.1.9 still supports HCF)</i></p>
-		<h3>Changelog:</h3>
+		<h4>Changelog:</h4>
 		<p><b>Items &amp; Armor:</b></p>
 		<ul>
 			<li>Added Cassettes:
@@ -657,7 +657,7 @@
 			<li><span style="color: rgb(224,62,45);"><b>Holiday Creator Features must be OFF</b></span></li>
 		</ul>
 		<p><i>(PFE v1.1.9 still supports HCF)</i></p>
-		<h3>Changelog:</h3>
+		<h4>Changelog:</h4>
 		<p><b>Retextured:</b></p>
 		<ul>
 			<li>Cobblestone Generator</li>
@@ -704,7 +704,7 @@
 			<li><span style="color: rgb(224,62,45);"><b>Holiday Creator Features must be OFF</b></span></li>
 		</ul>
 		<p>(<i>PFE v1.1.9 still supports HCF</i>)</p>
-		<h3>Changelog:</h3>
+		<h4>Changelog:</h4>
 		<p><b>Items &amp; Armor:</b></p>
 		<ul>
 			<li>Added Nebula Logger
@@ -1108,7 +1108,7 @@
 		<ul>
 			<li>Its once again time for an update!</li>
 		</ul>
-		<h3>Changelog:</h3>
+		<h4>Changelog:</h4>
 		<p><b>Items:</b></p>
 		<ul>
 			<li>Added 3 Kill Quests</li>
@@ -1657,7 +1657,7 @@
 			<li>Its once again time for an update!</li>
 			<li>Note: V1.1.5 &amp; V1.1.6 were merged into this update!</li>
 		</ul>
-		<h3>Changelog:</h3>
+		<h4>Changelog:</h4>
 		<p><b>Items:</b></p>
 		<ul>
 			<li>Wood Battleaxe is no longer a WIP</li>
@@ -2077,7 +2077,7 @@
 			<li><b>Balancing</b></li>
 			<li><b>WIP Changes</b></li>
 		</ul>
-		<h3>Full Changelog:</h3>
+		<h4>Full Changelog:</h4>
 		<p><b>ModBay Changes:</b></p>
 		<ul>
 			<li>Started to make the information on this page much more in-depth and updated</li>
