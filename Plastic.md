@@ -5,11 +5,23 @@ Identifier: **poke:wire**
 
 ### Usage:
 * Crafting Component
-* Recipe in:
-  * 
+* Used in:
+  * [Dye Unmixer](https://github.com/ItsMePok/PFE/wiki/Dye-Unmixer)
+  * [Miner Helmet](https://github.com/ItsMePok/PFE/wiki/Miner-Helmet)
+  * [Empty Cassette](https://github.com/ItsMePok/PFE/wiki/Empty-Cassette)
+  * [Armor Stand Hider](https://github.com/ItsMePok/PFE/wiki/Armor-Stand-Hider)
+  * [Armor Stand Remover](https://github.com/ItsMePok/PFE/wiki/Armor-Stand-Remover)
+  * [Armor Stand Unhider](https://github.com/ItsMePok/PFE/wiki/Armor-Stand-Unhider)
+  * [Jackhammer](https://github.com/ItsMePok/PFE/wiki/Jackhammer)
+  * [Panic Button](https://github.com/ItsMePok/PFE/wiki/Panic-Button)
+  * [Snow Shovel](https://github.com/ItsMePok/PFE/wiki/Snow-Shovel)
+  * [Circuit Sword](https://github.com/ItsMePok/PFE/wiki/Circuit-Sword)
+  * [Wire](https://github.com/ItsMePok/PFE/wiki/Wire)
 
 ### Obtaining:
-  * Found in the 
+* Found in Structures:
+  * [Abandoned Ship](https://github.com/ItsMePok/PFE/wiki/Abandoned-Ship)
+  * [Broken Conduit](https://github.com/ItsMePok/PFE/wiki/Broken-Conduit)
 # Recipe:
 |<a href="https://minecraft.wiki/w/Sand"><img src="https://minecraft.wiki/images/thumb/Sand_JE5_BE3.png/150px-Sand_JE5_BE3.png?ae2df" width="160"/></a>|<a href="https://minecraft.wiki/w/Sand"><img src="https://minecraft.wiki/images/thumb/Sand_JE5_BE3.png/150px-Sand_JE5_BE3.png?ae2df" width="160"/></a>|<a href="https://minecraft.wiki/w/Sand"><img src="https://minecraft.wiki/images/thumb/Sand_JE5_BE3.png/150px-Sand_JE5_BE3.png?ae2df" width="160"/></a>|
 |---|---|---|
