@@ -5,7 +5,8 @@
 >
 > (Ex. 1.2.0.8 is the 8th beta for the 1.2.1 update cycle)
 
-
+> [!NOTE]
+> If I find more changelogs I'll put them here. this was the old ones I had saved on ModBay
 
 # 1.2.1
 <p><b>Experimental toggles needed:</b></p>
