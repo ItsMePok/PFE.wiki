@@ -1,4 +1,13 @@
-# PFE v1.2.1
+> [!TIP]
+> Version Syntax:
+>
+> 1.`Major-Version`.`Minor-Version`.`Beta`.`Hotfix`
+>
+> (Ex. 1.2.0.8 is the 8th beta for the 1.2.1 update cycle)
+
+
+
+# 1.2.1
 <p><b>Experimental toggles needed:</b></p>
 <ul>
 	<li><b>Beta APIs</b></li>
