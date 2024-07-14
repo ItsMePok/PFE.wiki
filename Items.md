@@ -55,6 +55,8 @@
 * [Ban Hammer Shaft](https://github.com/ItsMePok/PFE/wiki/Ban-Hammer-Shaft)
 * [Ban Hammer Head](https://github.com/ItsMePok/PFE/wiki/Ban-Hammer-Head)
 * [Ruin Key](https://github.com/ItsMePok/PFE/wiki/Ruin-Key)
+* [Wire](https://github.com/ItsMePok/PFE/wiki/Wire)
+* [Plastic](https://github.com/ItsMePok/PFE/wiki/Plastic)
 
 ## Cassettes
 * [Cassette - Galactic March](https://github.com/ItsMePok/PFE/wiki/Cassette-Galactic-March)
