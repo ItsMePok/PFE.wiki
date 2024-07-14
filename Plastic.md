@@ -1,7 +1,7 @@
 # Plastic
 <a href="https://github.com/ItsMePok/PFE/wiki/Plastic"><img src="https://github.com/user-attachments/assets/ef6c978f-76ec-48e4-aa89-29c2d98f4624" width="160"/></a>
 
-Identifier: **poke:wire**
+Identifier: **poke:plastic**
 
 ### Usage:
 * Crafting Component
