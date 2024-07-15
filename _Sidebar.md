@@ -17,3 +17,5 @@
 ## [Mobs](https://github.com/ItsMePok/PFE/wiki/Mobs)
 
 ## [Structures](https://github.com/ItsMePok/PFE/wiki/Structures)
+
+## [Changelog History](https://github.com/ItsMePok/PFE/wiki/Changelog-History)
