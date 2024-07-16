@@ -17,7 +17,7 @@ Enchant type: **Axe**
 
 Repairable with:
 * **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
-* **Amethyst Shard**
+* **[Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard)**
 
 Can Break:
 * **All PFE Blocks**
@@ -26,5 +26,5 @@ Can Break:
 ### Obtaining:
 * Crafted With:
     * 1x **[Netherite Haxel](https://github.com/ItsMePok/PFE/wiki/Netherite-Haxel)**
-    * 4x **Amethyst Shard**
+    * 4x **[Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard)**
     * 4x **Amethyst Block**

@@ -13,7 +13,7 @@ Enchant type: **Sword**
 
 Repairable with:
 * **Repair Core**
-* **Amethyst Shard**
+* **[Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard)**
 
 Can Break:
 * **Cobwebs**

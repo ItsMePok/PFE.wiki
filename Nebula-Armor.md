@@ -9,6 +9,7 @@ Set Effects:
 * Hero of the Village 3
 * Water Breathing 2
 * Fire Resistance
+* Health Boost (+10 Hearts)
 
 ## Nebula Helmet
 ![poke_nebula_helmet](https://github.com/ItsMePok/PFE/assets/136857747/8a8a4206-a536-4cc4-a06b-992949809105)

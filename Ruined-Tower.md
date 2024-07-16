@@ -45,7 +45,7 @@
 |Gold Ingot|2-7|15|
 |Emerald|1-3|15|
 |Sculk Shrieker|1-3|15|
-|Amethyst Shard|1|15|
+|[Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard)|1|15|
 |Cobweb|1|10|
 |Echo Shard|1|5|
 |Diamond|1-3|5|
@@ -59,7 +59,7 @@
 |String|1-8|10|
 |String|1-8|10|
 |Sculk|1-8|10|
-|Amethyst Shard|1-8|10|
+|[Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard)|1-8|10|
 |Soul Lantern|1-8|10|
 |Cobbled Deepslate|1-8|10|
 |Candle (Random Color)|1-8|10|
