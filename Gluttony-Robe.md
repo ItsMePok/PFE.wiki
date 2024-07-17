@@ -16,7 +16,7 @@ Armor: **6**
 Enchant type: **Helmet**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 
 Trimmable: **Yes**
 
@@ -32,6 +32,6 @@ Armor: **10**
 Enchant type: **Chestplate**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 
 Trimmable: **Yes**

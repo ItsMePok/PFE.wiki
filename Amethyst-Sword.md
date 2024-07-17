@@ -12,7 +12,7 @@ Mining Speed: **60**
 Enchant type: **Sword**
 
 Repairable with:
-* **Repair Core**
+* **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **[Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard)**
 
 Can Break:
