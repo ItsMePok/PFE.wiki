@@ -21,7 +21,7 @@ Repairable with:
 * **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **[Hellish Ingot](https://github.com/ItsMePok/PFE/wiki/Hellish-Ingot)**
 
-Trimmable: **Yes but texture support is not available yet**
+Trimmable: **Yes**
 
 ## Recipe:
 
@@ -46,7 +46,7 @@ Repairable with:
 * **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **[Hellish Ingot](https://github.com/ItsMePok/PFE/wiki/Hellish-Ingot)**
 
-Trimmable: **Yes but texture support is not available yet**
+Trimmable: **Yes**
 
 ## Recipe:
 

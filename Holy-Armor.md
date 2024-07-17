@@ -20,7 +20,7 @@ Repairable with:
 * **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **[Holy Ingot](https://github.com/ItsMePok/PFE/wiki/Holy-Ingot)**
 
-Trimmable: **Yes but texture support is not available yet**
+Trimmable: **Yes**
 
 ## Recipe:
 
@@ -44,7 +44,7 @@ Repairable with:
 * **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
 * **[Holy Ingot](https://github.com/ItsMePok/PFE/wiki/Holy-Ingot)**
 
-Trimmable: **Yes but texture support is not available yet**
+Trimmable: **Yes**
 
 
 ## Holy Leggings

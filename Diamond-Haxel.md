@@ -17,7 +17,7 @@ Enchant type: **Axe**
 
 Repairable with:
 * **[Repair Core](https://github.com/ItsMePok/PFE/wiki/Repair-Core)**
-* **Diamond**
+* **[Diamond](https://minecraft.wiki/w/Diamond)**
 
 Can Break:
 * **All PFE Blocks**
@@ -26,5 +26,5 @@ Can Break:
 ### Obtaining:
 * Crafted With:
     * 1x **[Emerald Haxel](https://github.com/ItsMePok/PFE/wiki/Emerald-Haxel)**
-    * 4x **Diamond**
-    * 4x **Diamond Block**
+    * 4x **[Diamond](https://minecraft.wiki/w/Diamond)**
+    * 4x **[Diamond Block](https://minecraft.wiki/w/Block_of_Diamond)**
