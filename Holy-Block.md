@@ -1,5 +1,5 @@
 # Holy Block
-![Holy Block](https://github.com/user-attachments/assets/235219c3-5e7d-480b-bc1e-676d958111e2)
+![Holy Block](https://github.com/user-attachments/assets/0e75ca66-3000-4b89-b0c0-766af99e9002)
 
 # Recipe
 ||||
