@@ -24,6 +24,13 @@ Repairable with:
 
 Trimmable: **Yes**
 
+## Recipe:
+
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
+|---|---|---|
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Platinum-Upgrade-Core"><img src="https://github.com/ItsMePok/PFE/assets/136857747/31a3075a-f2ec-4825-8333-e93509fcc6ca" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Demonic-Armor#demonic-helmet"><img src="https://github.com/ItsMePok/PFE/assets/136857747/b3cd0709-a33b-48e0-96c6-38cef9021655" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
+
 ## Void Chestplate
 ![poke_void_chestplate](https://github.com/ItsMePok/PFE/assets/136857747/ad3b350f-0344-45a7-9b6e-b52c7e649b29)
 
@@ -41,6 +48,13 @@ Repairable with:
 * **[Void Nugget](https://github.com/ItsMePok/PFE/wiki/Void-Nugget)**
 
 Trimmable: **Yes**
+
+## Recipe:
+
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
+|---|---|---|
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Platinum-Upgrade-Core"><img src="https://github.com/ItsMePok/PFE/assets/136857747/31a3075a-f2ec-4825-8333-e93509fcc6ca" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Demonic-Armor#demonic-helmet"><img src="https://github.com/ItsMePok/PFE/assets/136857747/318cf86b-98c3-4e46-ac31-c84c1c11a34c" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
 
 ## Void Leggings
 ![poke_void_leggings](https://github.com/ItsMePok/PFE/assets/136857747/0c5a36cb-cc83-4e5c-a102-0fcc8da9192a)
@@ -60,6 +74,13 @@ Repairable with:
 
 Trimmable: **Yes**
 
+## Recipe:
+
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
+|---|---|---|
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Platinum-Upgrade-Core"><img src="https://github.com/ItsMePok/PFE/assets/136857747/31a3075a-f2ec-4825-8333-e93509fcc6ca" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Demonic-Armor#demonic-helmet"><img src="https://github.com/ItsMePok/PFE/assets/136857747/c76d8338-8a22-45f8-8660-a3dfeebf7b1c" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
+
 ## Void Boots
 ![poke_void_boots](https://github.com/ItsMePok/PFE/assets/136857747/04306433-a506-4c38-ba3c-b47a832cfbcb)
 
@@ -77,3 +98,10 @@ Repairable with:
 * **[Void Nugget](https://github.com/ItsMePok/PFE/wiki/Void-Nugget)**
 
 Trimmable: **Yes**
+
+## Recipe:
+
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
+|---|---|---|
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Platinum-Upgrade-Core"><img src="https://github.com/ItsMePok/PFE/assets/136857747/31a3075a-f2ec-4825-8333-e93509fcc6ca" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
+|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Demonic-Armor#demonic-helmet"><img src="https://github.com/ItsMePok/PFE/assets/136857747/f8df8bba-42a0-4092-8afc-21b84fa9c8fe" width="160"/></a>|<a href="https://github.com/ItsMePok/PFE/wiki/Void-Block"><img src="https://github.com/user-attachments/assets/98e8e0e5-c086-4e51-b3a8-220d76d43a96" width="160"/></a>|
