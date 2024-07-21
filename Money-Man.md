@@ -4,10 +4,24 @@ Identifier: **poke:money_man**
 ### Trades:
 > [!NOTE]
 > The Currency is not obtainable in survival & is really only useful for economy systems in servers
-####
-* 5x $1 -> $5
-* 5x $1 -> $5
-* 5x $1 -> $5
+#### Currency Exchange:
+|Wants|Gives|
+|---|---|
+|5x $1|$5
+|2x $5|$10
+|2x $10|$20
+|5x $10|$50
+|2x $50|$100
+|5x $100|$500
+|$5|5x $1
+|$10|2x $5
+|$20|2x $10
+|$50|5x $10
+|$100|2x $50
+|$500|5x $100
+#### Misc
+* Gold Token -> ModBay Pottery Sherd
+
 ### Obtaining:
  * Crafting The [Money Man Spawn Egg](https://github.com/ItsMePok/PFE/wiki/Money-Man#money-man-spawn-egg)
 
