@@ -22,6 +22,7 @@ Identifier: **poke:shopkeeper**
  * [Banished Star x2](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x2) -> [Turnip](https://github.com/ItsMePok/PFE/wiki/Trunip)
  * [Banished Star x5](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x5) -> [Red Present](https://github.com/ItsMePok/PFE/wiki/Red-Present)
  * [Banished Star x6](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x6) -> [Cassette - Aria Math](https://github.com/ItsMePok/PFE/wiki/Cassette-AriaMath)
+ * [Banished Star x6](https://github.com/ItsMePok/PFE/wiki/Banished-Star-x6) -> [Star Pottery Sherd](https://github.com/ItsMePok/PFE/wiki/Star-Sherd)
 
 ### Obtaining:
  * Crafting The [Shopkeeper Spawn Egg](https://github.com/ItsMePok/PFE/wiki/Shopkeeper#shopkeeper-spawn-egg)

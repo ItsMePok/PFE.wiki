@@ -14,6 +14,7 @@ Identifier: **poke:token_trader**
  * [Iron Token](https://github.com/ItsMePok/PFE/wiki/Iron-Token) -> [Cosmetic Trader](https://github.com/ItsMePok/PFE/wiki/Cosmetic-Trader)
  * [Iron Token](https://github.com/ItsMePok/PFE/wiki/Iron-Token) -> [Quest Trader](https://github.com/ItsMePok/PFE/wiki/Quest-Trader)
 #### Items / Blocks
+ * [Gold Token](https://github.com/ItsMePok/PFE/wiki/Gold-Token) -> [Cassette Pottery Sherd](https://github.com/ItsMePok/PFE/wiki/Cassette-Sherd)
  * [Diamond Token](https://github.com/ItsMePok/PFE/wiki/Diamond-Token) -> [Cassette - Galactic March](https://github.com/ItsMePok/PFE/wiki/Cassette-Galactic-March)
  * [5 Diamond Tokens](https://github.com/ItsMePok/PFE/wiki/Diamond-Token) -> [Crown](https://github.com/ItsMePok/PFE/wiki/Crown)
  * [Platinum Token](https://github.com/ItsMePok/PFE/wiki/Platinum-Token) -> [Swift Pickaxe](https://github.com/ItsMePok/PFE/wiki/Swift-Pickaxe)
