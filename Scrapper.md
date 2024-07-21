@@ -16,7 +16,7 @@ Identifier: **poke:scrapper**
 ### Obtaining:
  * Crafting The [Scrapper Spawn Egg](https://github.com/ItsMePok/PFE/wiki/Scrapper#scrapper-spawn-egg)
 
-## Money Man Spawn Egg
+## Scrapper Spawn Egg
 Usage: **Spawns the [Scrapper](https://github.com/ItsMePok/PFE/wiki/Scrapper)**
 
 ### Recipe:
