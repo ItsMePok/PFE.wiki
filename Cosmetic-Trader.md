@@ -1,6 +1,6 @@
 ## Cosmetic Trader
 
-Identifier: **poke:scrapper**
+Identifier: **poke:cosmetic_trader**
 ### Trades:
 |Wants|Gives|
 |---|---|
