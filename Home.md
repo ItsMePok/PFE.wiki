@@ -1,7 +1,8 @@
 > [!WARNING]
 > This wiki is being moved to https://pfewiki.gitbook.io/home
 >
-> This wiki will be removed when that wiki is ready
+> This wiki will be removed when that wiki is ready to be used
+
 Welcome to the PFE wiki!
 
 This is still very much a work in progress most things are missing/unfinished
