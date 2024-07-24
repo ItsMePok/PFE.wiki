@@ -1,3 +1,5 @@
+> [!WARNING]
+> This wiki is being moved to https://pfewiki.gitbook.io/home
 Welcome to the PFE wiki!
 
 This is still very much a work in progress most things are missing/unfinished
