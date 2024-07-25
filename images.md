@@ -9,3 +9,4 @@
 ![poke_onyx_shaft](https://github.com/user-attachments/assets/2711462c-b5b7-4923-88d2-523da33d3edd)
 ![poke_magnet_core](https://github.com/user-attachments/assets/1f634ad3-89be-4c1b-a221-e0c713fe2aa2)
 ![cobalt_block](https://github.com/user-attachments/assets/4a13c762-0f6f-40af-84e8-d50db1294a5d)
+![poke_rotten_chicken](https://github.com/user-attachments/assets/34d03e37-9cd2-4047-b7cf-a83b0ce93f99)
