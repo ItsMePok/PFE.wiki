@@ -26,5 +26,11 @@
 ![poke_astral_ingot](https://github.com/user-attachments/assets/41cf9ac1-c89c-4eea-9249-76036a858251)
 ![poke_void_ingot](https://github.com/user-attachments/assets/790448a7-113f-413d-a389-128319f007a7)
 ![poke_cobalt_ingot](https://github.com/user-attachments/assets/a5a960ad-9791-4325-9ff0-dd820bece694)
-
 ![death_block](https://github.com/user-attachments/assets/af642063-35e7-4d6f-946b-81bc19c7dd98)
+![poke_godly](https://github.com/user-attachments/assets/10deb511-7690-4f33-85cb-08dbaa6850b3)
+![poke_demonic](https://github.com/user-attachments/assets/4a58e30f-0f3b-4a71-9ffa-97d8257b4038)
+![poke_hellish](https://github.com/user-attachments/assets/f97b86e7-a909-4350-a4a5-ab6296aea67c)
+![poke_holy](https://github.com/user-attachments/assets/af3c03d9-d11b-4fe4-9284-d4fb1451ed2c)
+![poke_onyx](https://github.com/user-attachments/assets/9fbada47-b090-4b56-a50c-9e83343b2c3e)
+![poke_cobalt](https://github.com/user-attachments/assets/e58f477e-f83e-462f-86f8-48883f72b861)
+![poke_onyx_shaft](https://github.com/user-attachments/assets/a3414dac-2ab0-4f48-9401-e1724dc29e06)
