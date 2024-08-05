@@ -34,3 +34,16 @@
 ![poke_onyx](https://github.com/user-attachments/assets/9fbada47-b090-4b56-a50c-9e83343b2c3e)
 ![poke_cobalt](https://github.com/user-attachments/assets/e58f477e-f83e-462f-86f8-48883f72b861)
 ![poke_onyx_shaft](https://github.com/user-attachments/assets/a3414dac-2ab0-4f48-9401-e1724dc29e06)
+![radium block](https://github.com/user-attachments/assets/fe0ea111-53b9-4b17-afed-e5873cf4a3a7)
+![poke_cobalt_nugget](https://github.com/user-attachments/assets/8cdeb228-b758-4b2c-873a-208cf8bcdc77)
+![poke_nebula_stick](https://github.com/user-attachments/assets/35eabd0d-edb3-4a69-9890-d02d3674dd6d)
+
+![poke_void](https://github.com/user-attachments/assets/dac66eaf-d083-43e2-93a6-c7ada66124c8)
+![poke_astral](https://github.com/user-attachments/assets/e5f27edf-429f-4fe7-a11e-34e498e0bb8b)
+![poke_death](https://github.com/user-attachments/assets/54c35055-0c1d-41aa-9c41-5ebbf6558149)
+![poke_galaxy](https://github.com/user-attachments/assets/91e05169-43be-4ea2-874b-4648548dcf5f)
+![poke_medic](https://github.com/user-attachments/assets/4d76818f-0c13-4de9-846d-90094d966173)
+![poke_molten](https://github.com/user-attachments/assets/ed575ad7-5411-40a0-971a-99affaaf7d28)
+![poke_nebula](https://github.com/user-attachments/assets/7a4a98d9-c2a4-4218-b37d-3351dee2b6c2)
+
+![poke_godly_stick](https://github.com/user-attachments/assets/ee155826-bf49-494d-8d64-b2c330db0604)
