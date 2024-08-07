@@ -45,5 +45,5 @@
 ![poke_medic](https://github.com/user-attachments/assets/4d76818f-0c13-4de9-846d-90094d966173)
 ![poke_molten](https://github.com/user-attachments/assets/ed575ad7-5411-40a0-971a-99affaaf7d28)
 ![poke_nebula](https://github.com/user-attachments/assets/7a4a98d9-c2a4-4218-b37d-3351dee2b6c2)
-
 ![poke_godly_stick](https://github.com/user-attachments/assets/ee155826-bf49-494d-8d64-b2c330db0604)
+![poke_nebula_core - Copy](https://github.com/user-attachments/assets/057890f5-7558-4ffa-bba9-40c022d46622)
