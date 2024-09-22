@@ -37,6 +37,7 @@
 ![radium block](https://github.com/user-attachments/assets/fe0ea111-53b9-4b17-afed-e5873cf4a3a7)
 ![poke_cobalt_nugget](https://github.com/user-attachments/assets/8cdeb228-b758-4b2c-873a-208cf8bcdc77)
 ![poke_nebula_stick](https://github.com/user-attachments/assets/35eabd0d-edb3-4a69-9890-d02d3674dd6d)
+![calibrated_cobblestone_generator](https://github.com/user-attachments/assets/9051e0cd-612d-415a-863c-81739eadbee8)
 
 ![poke_void](https://github.com/user-attachments/assets/dac66eaf-d083-43e2-93a6-c7ada66124c8)
 ![poke_astral](https://github.com/user-attachments/assets/e5f27edf-429f-4fe7-a11e-34e498e0bb8b)
