@@ -48,3 +48,4 @@
 ![poke_nebula](https://github.com/user-attachments/assets/7a4a98d9-c2a4-4218-b37d-3351dee2b6c2)
 ![poke_godly_stick](https://github.com/user-attachments/assets/ee155826-bf49-494d-8d64-b2c330db0604)
 ![poke_nebula_core - Copy](https://github.com/user-attachments/assets/057890f5-7558-4ffa-bba9-40c022d46622)
+![calibrated_block_breaker](https://github.com/user-attachments/assets/02ae54a7-e8a3-4888-b37e-b83721e6ab63)
