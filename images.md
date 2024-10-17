@@ -77,3 +77,7 @@
 ![poke_spook](https://github.com/user-attachments/assets/5ecfb098-a454-42ea-804f-03537ecbe44f)
 ![poke_star](https://github.com/user-attachments/assets/0eab2ff3-ca98-4521-8fd3-70d1940b1da0)
 ![poke_knightling](https://github.com/user-attachments/assets/ecf8890d-bcd7-40fe-a234-bae304578bc9)
+![soul_blaze_icon](https://github.com/user-attachments/assets/006c02eb-0cef-4288-a074-ad3a1771f1d7)
+
+![soul_blaze](https://github.com/user-attachments/assets/2169f5c1-d358-4969-9c97-bc1e52d0169b)
+![spawn_weight](https://github.com/user-attachments/assets/04d33e72-a6ea-47f5-a5ea-76970841feec)
