@@ -81,3 +81,5 @@
 
 ![soul_blaze](https://github.com/user-attachments/assets/2169f5c1-d358-4969-9c97-bc1e52d0169b)
 ![spawn_weight](https://github.com/user-attachments/assets/04d33e72-a6ea-47f5-a5ea-76970841feec)
+![heart_half](https://github.com/user-attachments/assets/d2f17419-6ecf-4657-8385-4b661e187c3d)
+![heart_new](https://github.com/user-attachments/assets/d579487f-a02f-4807-b80e-a10225154437)
