@@ -41,7 +41,6 @@
 ![poke_nebula_nugget](https://github.com/user-attachments/assets/8a9b549c-7be4-40a6-b91a-e52d4bc316e6)
 ![nebula_block](https://github.com/user-attachments/assets/d7998150-2531-4071-91d8-5210c8bc5795)
 ![poke_godly_nugget](https://github.com/user-attachments/assets/7af8515a-ad1b-4b05-b0c2-57b220938e75)
-
 ![poke_void](https://github.com/user-attachments/assets/dac66eaf-d083-43e2-93a6-c7ada66124c8)
 ![poke_astral](https://github.com/user-attachments/assets/e5f27edf-429f-4fe7-a11e-34e498e0bb8b)
 ![poke_death](https://github.com/user-attachments/assets/54c35055-0c1d-41aa-9c41-5ebbf6558149)
@@ -78,8 +77,12 @@
 ![poke_star](https://github.com/user-attachments/assets/0eab2ff3-ca98-4521-8fd3-70d1940b1da0)
 ![poke_knightling](https://github.com/user-attachments/assets/ecf8890d-bcd7-40fe-a234-bae304578bc9)
 ![soul_blaze_icon](https://github.com/user-attachments/assets/006c02eb-0cef-4288-a074-ad3a1771f1d7)
-
 ![soul_blaze](https://github.com/user-attachments/assets/2169f5c1-d358-4969-9c97-bc1e52d0169b)
 ![spawn_weight](https://github.com/user-attachments/assets/04d33e72-a6ea-47f5-a5ea-76970841feec)
 ![heart_half](https://github.com/user-attachments/assets/d2f17419-6ecf-4657-8385-4b661e187c3d)
 ![heart_new](https://github.com/user-attachments/assets/d579487f-a02f-4807-b80e-a10225154437)
+![poke_baguette](https://github.com/user-attachments/assets/faa23787-87a1-4aee-8d45-01ec89b1e3d2)
+![flame_full_image](https://github.com/user-attachments/assets/2033baae-dc33-4acd-a5a3-52e549146bea)
+![poke_toast](https://github.com/user-attachments/assets/32798c35-58b5-420e-920e-2d6ee12c84aa)
+![poke_grilled_cheese](https://github.com/user-attachments/assets/a4aa7585-f950-4da9-9cee-e5a5d421b66b)
+![effect_particles](https://github.com/user-attachments/assets/53329be8-f7e5-4c01-b7e4-a27b567c7998)
