@@ -76,3 +76,4 @@
 ![poke_spell](https://github.com/user-attachments/assets/ffb28058-732b-4b96-9bb6-8327ff2f9873)
 ![poke_spook](https://github.com/user-attachments/assets/5ecfb098-a454-42ea-804f-03537ecbe44f)
 ![poke_star](https://github.com/user-attachments/assets/0eab2ff3-ca98-4521-8fd3-70d1940b1da0)
+![poke_knightling](https://github.com/user-attachments/assets/ecf8890d-bcd7-40fe-a234-bae304578bc9)
