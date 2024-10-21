@@ -86,3 +86,5 @@
 ![poke_toast](https://github.com/user-attachments/assets/32798c35-58b5-420e-920e-2d6ee12c84aa)
 ![poke_grilled_cheese](https://github.com/user-attachments/assets/a4aa7585-f950-4da9-9cee-e5a5d421b66b)
 ![effect_particles](https://github.com/user-attachments/assets/53329be8-f7e5-4c01-b7e4-a27b567c7998)
+![hunger_half](https://github.com/user-attachments/assets/f6b2ec5f-ab15-45ef-88ca-d5a9bde69ea3)
+![poke_sugar_water](https://github.com/user-attachments/assets/81d985f3-0c44-468e-ba2e-65c26664b823)
