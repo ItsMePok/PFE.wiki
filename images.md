@@ -136,3 +136,5 @@
 ![listener-3](https://github.com/user-attachments/assets/26b9f589-deaa-4abe-9f10-67df02e6aa1d)
 ![money_man](https://github.com/user-attachments/assets/b8730220-4755-4ead-a51c-da527ff5f245)
 ![raccoon](https://github.com/user-attachments/assets/6b2ba129-7ce5-4131-891a-9a8c124bb7d8)
+![carved_melon](https://github.com/user-attachments/assets/d6eef8f5-1125-495a-9d90-72e20d2d7e64)
+![poke_ban_hammer](https://github.com/user-attachments/assets/9d9cce25-0d83-4086-9e74-0f97c52190d4)
