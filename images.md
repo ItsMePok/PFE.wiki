@@ -138,3 +138,6 @@
 ![raccoon](https://github.com/user-attachments/assets/6b2ba129-7ce5-4131-891a-9a8c124bb7d8)
 ![carved_melon](https://github.com/user-attachments/assets/d6eef8f5-1125-495a-9d90-72e20d2d7e64)
 ![poke_ban_hammer](https://github.com/user-attachments/assets/9d9cce25-0d83-4086-9e74-0f97c52190d4)
+![cassette_trader](https://github.com/user-attachments/assets/378c83d0-c315-4064-9951-f3017f39ba4c)
+![cassette_trader](https://github.com/user-attachments/assets/de1365f6-2eac-498b-98d7-e391fb69cc00)
+![poke_boss_event_config](https://github.com/user-attachments/assets/a7627a43-c3d4-4924-8a95-c87394c7d164)
