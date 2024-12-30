@@ -55,6 +55,7 @@ Pickaxe:
 ![poke_nebula_core - Copy](https://github.com/user-attachments/assets/057890f5-7558-4ffa-bba9-40c022d46622)
 ![poke_pumpkin_spice](https://github.com/user-attachments/assets/a96961e2-9018-4f25-bcc5-811abff55a78)
 ![poke_milk_bottle](https://github.com/user-attachments/assets/ab064ff8-ecab-4101-b7e7-a7ec210c4788)
+
 ![poke_storm](https://github.com/user-attachments/assets/6d9ffac7-ce19-487b-b511-3973f211446f)
 ![poke_wizard](https://github.com/user-attachments/assets/d7e84687-9b57-46cf-b3fb-efcd8abdd4d8)
 ![poke_bee](https://github.com/user-attachments/assets/327c9ff6-83c8-40d6-9846-adf61a689954)
@@ -78,6 +79,10 @@ Pickaxe:
 ![poke_spook](https://github.com/user-attachments/assets/5ecfb098-a454-42ea-804f-03537ecbe44f)
 ![poke_star](https://github.com/user-attachments/assets/0eab2ff3-ca98-4521-8fd3-70d1940b1da0)
 ![poke_knightling](https://github.com/user-attachments/assets/ecf8890d-bcd7-40fe-a234-bae304578bc9)
+![poke_present](https://github.com/user-attachments/assets/b5d48316-3453-4ba5-a1d6-bc7a1db5188e)
+![poke_snowflake](https://github.com/user-attachments/assets/85dafcd5-7833-4793-9c7a-9ddd089fc4b5)
+![poke_tree](https://github.com/user-attachments/assets/8a675011-fce8-4c65-b162-4c79a294ec79)
+
 ![poke_ban_hammer](https://github.com/user-attachments/assets/9d9cce25-0d83-4086-9e74-0f97c52190d4)
 ![poke_boss_event_config](https://github.com/user-attachments/assets/a7627a43-c3d4-4924-8a95-c87394c7d164)
 ![poke_sugar_water](https://github.com/user-attachments/assets/81d985f3-0c44-468e-ba2e-65c26664b823)
@@ -88,6 +93,7 @@ Pickaxe:
 ![cassette_cat](https://github.com/user-attachments/assets/34b07696-af86-4a48-bf19-a97ab0dc4516)
 ![sundial](https://github.com/user-attachments/assets/c239d81f-8290-4661-a140-45ada10d53de)
 ![apollo](https://github.com/user-attachments/assets/3d12db84-a7f5-40a4-99be-4659a23bc287)
+
 
 ## Blocks:
 
@@ -165,6 +171,8 @@ Passive:
 ![red_panda](https://github.com/user-attachments/assets/d8bd515a-aed1-4c8c-8141-c081cba6dc64)
 
 Neutral:
+
+![retro_llama](https://github.com/user-attachments/assets/ec40b650-009e-4400-b208-35a2107a284f)
 
 ![bone_bear](https://github.com/user-attachments/assets/776c6c75-03a5-4d40-a598-9273ee9c7e22)
 ![windswept_bear](https://github.com/user-attachments/assets/3c11129f-afe5-47b0-93bd-15dd3cfdc021)
