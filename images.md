@@ -263,6 +263,4 @@ Other:
 ![heart_new](https://github.com/user-attachments/assets/d579487f-a02f-4807-b80e-a10225154437)
 ![blank](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)
 ![pickaxe_break](https://github.com/user-attachments/assets/d1e653c0-4330-48e7-afc4-19c7eb52cb95)
-
-![RawHellishBlock](https://github.com/user-attachments/assets/79132f5b-17e0-492a-ab29-bc069bf2d12d)
-![RawHolyBlock](https://github.com/user-attachments/assets/7c95b25d-2f68-4a11-ae5f-3aa44314b0d2)
+![EndGuardTowerPixel](https://github.com/user-attachments/assets/5343169a-ca09-4e79-b623-7efddc0a2fac)
