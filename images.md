@@ -171,7 +171,19 @@ Ores:
 ![NetherOnyxOre](https://github.com/user-attachments/assets/8d0a62bb-c3ff-42db-9e2b-598d886dea1a)
 ![NetherShadeOre](https://github.com/user-attachments/assets/beec0061-a11b-4e5d-9a50-f447b5d75274)
 
+Raw Ore Blocks:
 
+![RawNebulaBlock](https://github.com/user-attachments/assets/160e5d54-b32e-4b78-9d75-676e05f591f0)
+![RawOnyxBlock](https://github.com/user-attachments/assets/e3c374e2-266f-4532-818c-a9e225bc74ae)
+![RawHellishBlock](https://github.com/user-attachments/assets/c7dfe120-db74-45f5-bd58-416745dfd18b)
+![RawHolyBlock](https://github.com/user-attachments/assets/b6e9fe92-93ba-4fb5-a4fc-362f5a7cd7ea)
+![RawShadeBlock](https://github.com/user-attachments/assets/dd33c85d-d0d6-4078-bef7-ee007cc7731c)
+![RawVoidBlock](https://github.com/user-attachments/assets/747e33df-a17c-402a-be00-e5662a1fb4af)
+![RawAstralBlock](https://github.com/user-attachments/assets/0fbdda80-41e4-4426-aa6d-017f0456eeae)
+![RawCobaltBlock](https://github.com/user-attachments/assets/ad2a2a10-b2fc-45fd-ad62-a1c0765e5ee0)
+![RawDemonicBlock](https://github.com/user-attachments/assets/43617968-5e4a-4cd7-b2e0-b44deeec55d0)
+![RawGalaxyBlock](https://github.com/user-attachments/assets/88aab0b1-c76b-436e-9c83-4e4abf01460e)
+![RawGodlyBlock](https://github.com/user-attachments/assets/1f7add1a-6a72-47bc-83b6-795e4bd7301e)
 
 Misc Blocks:
 
@@ -252,3 +264,5 @@ Other:
 ![blank](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)
 ![pickaxe_break](https://github.com/user-attachments/assets/d1e653c0-4330-48e7-afc4-19c7eb52cb95)
 
+![RawHellishBlock](https://github.com/user-attachments/assets/79132f5b-17e0-492a-ab29-bc069bf2d12d)
+![RawHolyBlock](https://github.com/user-attachments/assets/7c95b25d-2f68-4a11-ae5f-3aa44314b0d2)
