@@ -17,6 +17,21 @@ Ingots
 ![poke_hellish_ingot](https://github.com/user-attachments/assets/e6e26a7c-8964-439e-879d-144557e277d7)
 ![poke_holy_ingot](https://github.com/user-attachments/assets/3e6cd2a4-3434-4f70-8255-9cd357bfb920)
 
+Raw Ore:
+
+![raw_astral](https://github.com/user-attachments/assets/27891a4d-5b2c-4aef-9b1f-0626acd7e443)
+![poke_raw_void](https://github.com/user-attachments/assets/3ce048b9-eeba-4f16-b798-7d64c64d8019)
+![poke_raw_cobalt](https://github.com/user-attachments/assets/7148a15d-59ed-4a2b-81aa-f031d3d5ef55)
+![poke_raw_demonic](https://github.com/user-attachments/assets/15d1b338-ccaf-4ea1-9d37-77eef8aba21d)
+![poke_raw_galaxy](https://github.com/user-attachments/assets/f36294fc-0e70-42c3-b7ac-f2d2bef79623)
+![poke_raw_godly](https://github.com/user-attachments/assets/2a203cab-9df5-4865-8ac9-69f02ee1c415)
+![poke_raw_hellish](https://github.com/user-attachments/assets/38701246-68fb-49d2-b6da-e00baeed17d8)
+![poke_raw_holy](https://github.com/user-attachments/assets/4ac06344-cea1-4c4b-a735-dc9d479805c2)
+![poke_raw_nebula](https://github.com/user-attachments/assets/27d0d1a6-0c75-453b-bd55-0daf466dd02e)
+![poke_raw_onyx](https://github.com/user-attachments/assets/b42c5751-3402-4724-9a55-b545444cc5b7)
+![poke_raw_shade](https://github.com/user-attachments/assets/53eb112e-1ed9-4e09-9b09-f4f2206461ef)
+
+
 Nuggets:
 
 ![poke_demonic_nugget](https://github.com/user-attachments/assets/a3d02a19-dcad-4c20-acac-39ae7761c855)
@@ -40,18 +55,29 @@ Pickaxe:
 ![poke_nebula](https://github.com/user-attachments/assets/7a4a98d9-c2a4-4218-b37d-3351dee2b6c2)
 ![poke_cobalt](https://github.com/user-attachments/assets/e58f477e-f83e-462f-86f8-48883f72b861)
 
+Gem Holders
+
+![echo_holder](https://github.com/user-attachments/assets/1a73ccd0-fc5d-457f-a5bc-f3206dec7afd)
+![ender_holder](https://github.com/user-attachments/assets/a6ee6653-c855-4657-9a5c-e10bb7b81ade)
+![golden_holder](https://github.com/user-attachments/assets/f55ef824-6a4d-471b-9af7-4fd67f2299e0)
+![kapow_holder](https://github.com/user-attachments/assets/e083a07c-ca9f-4e88-94df-c13cf43f2ddc)
+![obsidian_holder](https://github.com/user-attachments/assets/877144fc-9525-4479-8974-f1353fb1ca52)
+![diamond_holder](https://github.com/user-attachments/assets/67ae712c-5fb3-44a4-99a4-f388681ec13d)
+
 
 ![poke_gps_module](https://github.com/user-attachments/assets/e86a7ee9-4449-47a6-9164-6b435c473780)
 ![poke_electric_component](https://github.com/user-attachments/assets/74fc7c8a-64ec-44e5-b227-588b7485a088)
 ![poke_receiver](https://github.com/user-attachments/assets/d5e4412f-b092-413f-99d9-a9e09033cd29)
 ![poke_red_button](https://github.com/user-attachments/assets/fc83789b-3243-493e-8d39-eef443cd0653)
-![poke_onyx_shaft](https://github.com/user-attachments/assets/2711462c-b5b7-4923-88d2-523da33d3edd)
 ![poke_magnet_core](https://github.com/user-attachments/assets/1f634ad3-89be-4c1b-a221-e0c713fe2aa2)
 ![poke_rotten_chicken](https://github.com/user-attachments/assets/34d03e37-9cd2-4047-b7cf-a83b0ce93f99)
 ![poke_molten_slimeball](https://github.com/user-attachments/assets/e13f83a8-b0d5-47ed-bd3d-9623c9a5fab5)
+
 ![poke_onyx_shaft](https://github.com/user-attachments/assets/a3414dac-2ab0-4f48-9401-e1724dc29e06)
 ![poke_nebula_stick](https://github.com/user-attachments/assets/35eabd0d-edb3-4a69-9890-d02d3674dd6d)
 ![poke_godly_stick](https://github.com/user-attachments/assets/ee155826-bf49-494d-8d64-b2c330db0604)
+![poke_demonic_stick](https://github.com/user-attachments/assets/5588ec3a-5ad1-4b31-b10b-21bc955034b3)
+
 ![poke_nebula_core - Copy](https://github.com/user-attachments/assets/057890f5-7558-4ffa-bba9-40c022d46622)
 ![poke_pumpkin_spice](https://github.com/user-attachments/assets/a96961e2-9018-4f25-bcc5-811abff55a78)
 ![poke_milk_bottle](https://github.com/user-attachments/assets/ab064ff8-ecab-4101-b7e7-a7ec210c4788)
@@ -114,6 +140,38 @@ Ore Blocks:
 ![death_block](https://github.com/user-attachments/assets/af642063-35e7-4d6f-946b-81bc19c7dd98)
 ![radium block](https://github.com/user-attachments/assets/fe0ea111-53b9-4b17-afed-e5873cf4a3a7)
 ![nebula_block](https://github.com/user-attachments/assets/d7998150-2531-4071-91d8-5210c8bc5795)
+
+Ores:
+
+![cobaltOre](https://github.com/user-attachments/assets/b764cf3c-bec6-4819-9412-f69c94e783e5)
+![GalaxyOre](https://github.com/user-attachments/assets/9effb38f-b9b3-418b-9d55-f0a67f795e80)
+![GodlyOre](https://github.com/user-attachments/assets/fd5d887d-09cb-4ba4-a89a-2b7e34de271b)
+![HellishOre](https://github.com/user-attachments/assets/f4a2afe9-f3e4-49b7-a502-86d4ec3fbde6)
+![HolyOre](https://github.com/user-attachments/assets/de2806df-f02f-4b41-936c-103188283016)
+![ShadeOre](https://github.com/user-attachments/assets/56b2db0d-ae78-472a-8a90-568af9762b1a)
+
+![DeepslateCobaltOre](https://github.com/user-attachments/assets/8358f27d-dcc5-48c1-b9b8-ed6a006f53d2)
+![DeepslateDemonicOre](https://github.com/user-attachments/assets/3a504ca0-f0e8-4d24-af8b-8d7c65985827)
+![DeepslateGodlyOre](https://github.com/user-attachments/assets/cff3ee32-aff0-4504-b148-58e5728a0e54)
+![DeepslateHellishOre](https://github.com/user-attachments/assets/6cc28f0e-7286-44e4-b39d-41d9c5fb2697)
+![DeepslateHolyOre](https://github.com/user-attachments/assets/db2140db-3310-4861-b732-c7852cd9a185)
+![DeepslateOnyxOre](https://github.com/user-attachments/assets/46fdf310-c125-47d5-856e-80f7a949b139)
+![DeepslateShadeOre](https://github.com/user-attachments/assets/26c8ac65-df89-4f33-9170-0e0f1dec2bef)
+![VoidOre](https://github.com/user-attachments/assets/72da1935-3366-4a5c-96d1-4bc57c148b43)
+
+![EndGalaxyOre](https://github.com/user-attachments/assets/2d6b70fd-202b-4f0c-89bb-9fa4ca6dce87)
+![EndGodlyOre](https://github.com/user-attachments/assets/9f7a6d96-696d-46cf-9e92-d579741a6898)
+![EndHolyOre](https://github.com/user-attachments/assets/da498772-e7fc-4eab-92f6-823740c79c94)
+![EndNebulaOre](https://github.com/user-attachments/assets/c683db91-e731-4885-8266-ce6e188303f5)
+![EndVoidOre](https://github.com/user-attachments/assets/5eb0754a-8b2f-4c0c-b30f-ac2dc1720031)
+![astralOre](https://github.com/user-attachments/assets/d2d358bf-1649-4a69-93d1-860b5c3e533f)
+
+![NetherDemonicOre](https://github.com/user-attachments/assets/8bcceeb2-2e8d-477f-95e5-63cf511f3689)
+![NetherHellishOre](https://github.com/user-attachments/assets/157d98cc-8250-42e6-aa32-7eff118ec5f1)
+![NetherOnyxOre](https://github.com/user-attachments/assets/8d0a62bb-c3ff-42db-9e2b-598d886dea1a)
+![NetherShadeOre](https://github.com/user-attachments/assets/beec0061-a11b-4e5d-9a50-f447b5d75274)
+
+
 
 Misc Blocks:
 
@@ -192,4 +250,5 @@ Other:
 ![hunger_half](https://github.com/user-attachments/assets/f6b2ec5f-ab15-45ef-88ca-d5a9bde69ea3)
 ![heart_new](https://github.com/user-attachments/assets/d579487f-a02f-4807-b80e-a10225154437)
 ![blank](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)
+![pickaxe_break](https://github.com/user-attachments/assets/d1e653c0-4330-48e7-afc4-19c7eb52cb95)
 
