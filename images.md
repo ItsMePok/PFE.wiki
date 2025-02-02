@@ -64,6 +64,36 @@ Gem Holders
 ![obsidian_holder](https://github.com/user-attachments/assets/877144fc-9525-4479-8974-f1353fb1ca52)
 ![diamond_holder](https://github.com/user-attachments/assets/67ae712c-5fb3-44a4-99a4-f388681ec13d)
 
+Rings:
+
+![poke_shade_ring](https://github.com/user-attachments/assets/4a1d32b4-e361-48c0-8ea1-3c0533cd4909)
+![poke_shadow_ring](https://github.com/user-attachments/assets/f8ff245a-f7dc-4cda-90b7-2fbcb05b64bc)
+![poke_springy_ring](https://github.com/user-attachments/assets/059b3bfe-dafa-476e-9674-e2e6f00919f9)
+![poke_strength_ring](https://github.com/user-attachments/assets/229fef00-ee31-4bca-a49e-779256ad814b)
+![poke_volt_ring](https://github.com/user-attachments/assets/75f0c50d-9876-4485-a46a-785d7daa88ba)
+![poke_zeus_ring](https://github.com/user-attachments/assets/9d26abb3-4520-492e-a70e-6088dc0f736f)
+![poke_aqua_ring](https://github.com/user-attachments/assets/4c3e1893-668f-414b-9e0d-43c4d143db19)
+![poke_arrow_ring](https://github.com/user-attachments/assets/fcd1ed3f-cb33-45c3-9b30-6fca5c3529a0)
+![poke_darkness_ring](https://github.com/user-attachments/assets/b988702b-a469-498a-a34a-bf169d02a8c8)
+![poke_gravity_ring](https://github.com/user-attachments/assets/4ef0184a-8322-48f6-8877-33612d64210a)
+![poke_grim_ring](https://github.com/user-attachments/assets/b93edaa1-5574-4272-8b65-e94d471f8011)
+![poke_ice_ring](https://github.com/user-attachments/assets/02da2564-cafe-4c56-b140-c9bae95997ba)
+![poke_kapow_ring](https://github.com/user-attachments/assets/84a0b0d3-28a8-458c-9897-6f6302bcec97)
+![poke_med_ring](https://github.com/user-attachments/assets/79215e83-90b4-452c-9651-ba7c95b86eb8)
+![poke_nuke_ring](https://github.com/user-attachments/assets/d3a0f6ba-7697-4a46-9db1-98a31ff9d4f3)
+![poke_ore_ring](https://github.com/user-attachments/assets/03ca69b9-0b12-4b37-ace1-cf83bda706ca)
+![RainRing](https://github.com/user-attachments/assets/a36355a5-c64d-4093-858d-c9aab64038ab)
+![BlazeRing](https://github.com/user-attachments/assets/31a202b2-b9dc-4fac-960e-0930c24a2ed4)
+![WarpRing](https://github.com/user-attachments/assets/f968dcda-9871-49a0-a208-b49f519ed9ca)
+![DragonRing](https://github.com/user-attachments/assets/f928dfcb-abe1-4446-ab9b-e1f01bbc512e)
+
+Sticks:
+
+![poke_onyx_shaft](https://github.com/user-attachments/assets/a3414dac-2ab0-4f48-9401-e1724dc29e06)
+![poke_nebula_stick](https://github.com/user-attachments/assets/35eabd0d-edb3-4a69-9890-d02d3674dd6d)
+![poke_godly_stick](https://github.com/user-attachments/assets/ee155826-bf49-494d-8d64-b2c330db0604)
+![poke_demonic_stick](https://github.com/user-attachments/assets/5588ec3a-5ad1-4b31-b10b-21bc955034b3)
+
 
 ![poke_gps_module](https://github.com/user-attachments/assets/e86a7ee9-4449-47a6-9164-6b435c473780)
 ![poke_electric_component](https://github.com/user-attachments/assets/74fc7c8a-64ec-44e5-b227-588b7485a088)
@@ -72,12 +102,6 @@ Gem Holders
 ![poke_magnet_core](https://github.com/user-attachments/assets/1f634ad3-89be-4c1b-a221-e0c713fe2aa2)
 ![poke_rotten_chicken](https://github.com/user-attachments/assets/34d03e37-9cd2-4047-b7cf-a83b0ce93f99)
 ![poke_molten_slimeball](https://github.com/user-attachments/assets/e13f83a8-b0d5-47ed-bd3d-9623c9a5fab5)
-
-![poke_onyx_shaft](https://github.com/user-attachments/assets/a3414dac-2ab0-4f48-9401-e1724dc29e06)
-![poke_nebula_stick](https://github.com/user-attachments/assets/35eabd0d-edb3-4a69-9890-d02d3674dd6d)
-![poke_godly_stick](https://github.com/user-attachments/assets/ee155826-bf49-494d-8d64-b2c330db0604)
-![poke_demonic_stick](https://github.com/user-attachments/assets/5588ec3a-5ad1-4b31-b10b-21bc955034b3)
-
 ![poke_nebula_core - Copy](https://github.com/user-attachments/assets/057890f5-7558-4ffa-bba9-40c022d46622)
 ![poke_pumpkin_spice](https://github.com/user-attachments/assets/a96961e2-9018-4f25-bcc5-811abff55a78)
 ![poke_milk_bottle](https://github.com/user-attachments/assets/ab064ff8-ecab-4101-b7e7-a7ec210c4788)
@@ -218,6 +242,7 @@ Traders:
 ![scrapper](https://github.com/user-attachments/assets/67ed9674-d15b-4ee5-9757-22c486b17bf1)
 ![money_man](https://github.com/user-attachments/assets/b8730220-4755-4ead-a51c-da527ff5f245)
 ![cosmetic_trader](https://github.com/user-attachments/assets/0856c7e2-92d2-4860-9abd-b9fe8171266b)
+![Shopkeeper](https://github.com/user-attachments/assets/adc1c7b5-4611-4b54-b1a4-1fcaafe6c896)
 
 Passive:
 
@@ -242,6 +267,7 @@ Passive:
 
 Neutral:
 
+![RetroLlama](https://github.com/user-attachments/assets/f589f872-14e5-4115-bc6a-f907197bde17)
 ![retro_llama](https://github.com/user-attachments/assets/ec40b650-009e-4400-b208-35a2107a284f)
 
 ![bone_bear](https://github.com/user-attachments/assets/776c6c75-03a5-4d40-a598-9273ee9c7e22)
