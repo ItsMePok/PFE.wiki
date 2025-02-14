@@ -94,6 +94,18 @@ Sticks:
 ![poke_godly_stick](https://github.com/user-attachments/assets/ee155826-bf49-494d-8d64-b2c330db0604)
 ![poke_demonic_stick](https://github.com/user-attachments/assets/5588ec3a-5ad1-4b31-b10b-21bc955034b3)
 
+Quests:
+
+![KillQuest](https://github.com/user-attachments/assets/9e31ecd4-8d75-4aa5-bbdc-fd12405a6916)
+![MineQuest](https://github.com/user-attachments/assets/4016125d-db95-40f1-ada3-06990168ac86)
+![CraftQuest](https://github.com/user-attachments/assets/e2fed163-9b58-4314-8f19-c026581aa0dd)
+![FarmQuest](https://github.com/user-attachments/assets/6d109603-643a-48be-a447-f261da15d1b6)
+![GetCraftQuest](https://github.com/user-attachments/assets/1a8910ab-b4c3-4c4b-afec-d6d21ac716a8)
+![GetFarmQuest](https://github.com/user-attachments/assets/2df45f44-4451-4497-9ac4-c4dad3c63197)
+![GetKillQuest](https://github.com/user-attachments/assets/73bf5dab-49dd-404a-9e48-4f2389960cf4)
+![GetMineQuest](https://github.com/user-attachments/assets/3ceaaa58-43d4-4f70-a35d-aa47cc859159)
+
+Misc Items:
 
 ![poke_gps_module](https://github.com/user-attachments/assets/e86a7ee9-4449-47a6-9164-6b435c473780)
 ![poke_electric_component](https://github.com/user-attachments/assets/74fc7c8a-64ec-44e5-b227-588b7485a088)
@@ -105,6 +117,8 @@ Sticks:
 ![poke_nebula_core - Copy](https://github.com/user-attachments/assets/057890f5-7558-4ffa-bba9-40c022d46622)
 ![poke_pumpkin_spice](https://github.com/user-attachments/assets/a96961e2-9018-4f25-bcc5-811abff55a78)
 ![poke_milk_bottle](https://github.com/user-attachments/assets/ab064ff8-ecab-4101-b7e7-a7ec210c4788)
+
+Pottery Sherds:
 
 ![poke_storm](https://github.com/user-attachments/assets/6d9ffac7-ce19-487b-b511-3973f211446f)
 ![poke_wizard](https://github.com/user-attachments/assets/d7e84687-9b57-46cf-b3fb-efcd8abdd4d8)
@@ -212,6 +226,16 @@ Raw Ore Blocks:
 Misc Blocks:
 
 ![carved_melon](https://github.com/user-attachments/assets/d6eef8f5-1125-495a-9d90-72e20d2d7e64)
+![SmoothLimestone](https://github.com/user-attachments/assets/87fa69a8-7745-4de6-94a1-6060aac3f52b)
+![SmoothShadowstone](https://github.com/user-attachments/assets/cebe1a06-7d89-449b-8bdd-b568afa96a70)
+![CobbledLimestone](https://github.com/user-attachments/assets/6486505d-81ca-429e-bfce-efaf6951d131)
+![CobbledShadowstone](https://github.com/user-attachments/assets/e2de3a29-7821-4724-8fc7-cb7d1a1a653d)
+![Limestone](https://github.com/user-attachments/assets/f21c9fa8-4c50-43a5-af34-6beb59583755)
+![PolishedLimestone](https://github.com/user-attachments/assets/bb3554f0-b399-4f50-8e8b-045783fbb0a9)
+![PolishedShadowstone](https://github.com/user-attachments/assets/3f57df91-191f-4644-8b1b-73ce8d3d6ec5)
+![RedPresent](https://github.com/user-attachments/assets/1bb9cac2-5c5d-44fc-9ad8-7e3934d76f5c)
+![Shadowstone](https://github.com/user-attachments/assets/a34717d6-44f3-487a-b8c2-12633a98c3fd)
+
 ## Mobs:
 
 Hostile:
@@ -243,6 +267,7 @@ Traders:
 ![money_man](https://github.com/user-attachments/assets/b8730220-4755-4ead-a51c-da527ff5f245)
 ![cosmetic_trader](https://github.com/user-attachments/assets/0856c7e2-92d2-4860-9abd-b9fe8171266b)
 ![Shopkeeper](https://github.com/user-attachments/assets/adc1c7b5-4611-4b54-b1a4-1fcaafe6c896)
+![TokenTrader](https://github.com/user-attachments/assets/30c5b799-c00c-4ecd-b540-59b99cce7cbe)
 
 Passive:
 
