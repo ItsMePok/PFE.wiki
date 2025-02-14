@@ -315,3 +315,5 @@ Other:
 ![blank](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)
 ![pickaxe_break](https://github.com/user-attachments/assets/d1e653c0-4330-48e7-afc4-19c7eb52cb95)
 ![EndGuardTowerPixel](https://github.com/user-attachments/assets/5343169a-ca09-4e79-b623-7efddc0a2fac)
+![AbandonedShip](https://github.com/user-attachments/assets/ecb51b78-8302-4409-b89a-e3cc08226e4b)
+![AbandonedSwampsite](https://github.com/user-attachments/assets/5c0cd2b8-4e6f-4b80-a03c-643778b68f99)
