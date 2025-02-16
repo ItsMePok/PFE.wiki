@@ -157,7 +157,7 @@ Pottery Sherds:
 ![cassette_cat](https://github.com/user-attachments/assets/34b07696-af86-4a48-bf19-a97ab0dc4516)
 ![sundial](https://github.com/user-attachments/assets/c239d81f-8290-4661-a140-45ada10d53de)
 ![apollo](https://github.com/user-attachments/assets/3d12db84-a7f5-40a4-99be-4659a23bc287)
-
+![KnightlingHelmet](https://github.com/user-attachments/assets/8111c426-ab44-45ce-9c07-58e80a288964)
 
 ## Blocks:
 
@@ -255,6 +255,8 @@ Hostile:
 ![zombken](https://github.com/user-attachments/assets/6d5e0b3a-d887-4827-bcf3-ea47911a95b1)
 ![demonic_allay](https://github.com/user-attachments/assets/20dc2cb0-8d87-4157-8db3-bae28ef15b64)
 ![furnace_golem](https://github.com/user-attachments/assets/f1651577-a289-4d58-aed9-e402f0f202d1)
+![NecromancerIcon](https://github.com/user-attachments/assets/e973bed3-8e5f-4945-857f-b09595f91817)
+![ListenerIcon](https://github.com/user-attachments/assets/f97af77c-129d-411d-9802-fc9a78c7bcd0)
 
 
 Traders:
@@ -317,3 +319,7 @@ Other:
 ![EndGuardTowerPixel](https://github.com/user-attachments/assets/5343169a-ca09-4e79-b623-7efddc0a2fac)
 ![AbandonedShip](https://github.com/user-attachments/assets/ecb51b78-8302-4409-b89a-e3cc08226e4b)
 ![AbandonedSwampsite](https://github.com/user-attachments/assets/5c0cd2b8-4e6f-4b80-a03c-643778b68f99)
+![BrokenConduit](https://github.com/user-attachments/assets/4283da53-80e5-490f-9953-b1d2e499f11b)
+![DesertVault](https://github.com/user-attachments/assets/34815cbb-7336-49bb-9ffc-adb812a142d1)
+![GroveRock](https://github.com/user-attachments/assets/26f779d8-b1eb-4735-9809-2c92e026a93f)
+![RuinedTower](https://github.com/user-attachments/assets/2eb92e8c-cea5-4abc-9c21-1bb37642558e)
