@@ -1,5 +1,42 @@
 ## Items:
 
+![BanishedStar](https://github.com/user-attachments/assets/08783214-707d-4b2d-a217-01674ab56fb2)
+![BanishedStarX2](https://github.com/user-attachments/assets/d78b3861-7b8d-441b-8e55-d47c402c9294)
+![BanishedStarX3](https://github.com/user-attachments/assets/0018d60e-8b28-4d11-b867-f34c11a96150)
+![BanishedStarX4](https://github.com/user-attachments/assets/dd474d7c-f659-4211-885e-3e57421a4b87)
+![BanishedStarX5](https://github.com/user-attachments/assets/03016b1d-1064-4a0c-ac14-cdcd5525e64f)
+![BanishedStarX6](https://github.com/user-attachments/assets/8b6fb450-245b-4cf0-9ade-01b882decd37)
+![BanishedStarX7](https://github.com/user-attachments/assets/e46be6a6-95e6-4a01-bf93-b449fa7a87ac)
+![BanishedStarX8](https://github.com/user-attachments/assets/81aeeb92-520d-4bc1-9502-f9ab6a02ec2f)
+![BanishedStarX9](https://github.com/user-attachments/assets/e81dc80e-7c6a-4df4-8851-558d8c2ff173)
+![BanishedStarX10](https://github.com/user-attachments/assets/19e1c60f-2ffa-4f0e-969d-d9adb5cacf4b)
+
+![Bounty](https://github.com/user-attachments/assets/d8bf2c01-5a2e-48d1-bee2-c0e3bda56380)
+![FloppyDisk](https://github.com/user-attachments/assets/0fbe80d0-461d-4d9b-9e3b-bb232be4644f)
+![GoldenChicken](https://github.com/user-attachments/assets/7767df33-d254-42bd-bedd-341ecf4ef2a3)
+![NecromancerStaff](https://github.com/user-attachments/assets/455a60a4-97f6-4aab-bbed-b7270c231835)
+
+![CactusBoots](https://github.com/user-attachments/assets/852a986f-8edd-4d9a-a62a-299b17922e02)
+![CactusChestplate](https://github.com/user-attachments/assets/8967ca1c-a60f-4381-8d36-5e2064d856c9)
+![CactusHelmet](https://github.com/user-attachments/assets/850e08c0-abce-4a21-a1fd-436e074c7696)
+![CactusLeggings](https://github.com/user-attachments/assets/890240ab-05c7-42da-9aca-e7036a3c4536)
+
+![WitherSpawner](https://github.com/user-attachments/assets/94e903b2-7c38-477c-a5aa-ac6df0f9a455)
+![CassetteTraderSpawnEgg](https://github.com/user-attachments/assets/321a7cbd-75fc-4479-91d2-a69fb57689fa)
+![CosmeticTraderSpawnEgg](https://github.com/user-attachments/assets/6d4a7fae-289d-4d1c-a406-7bca180005b8)
+![FurnaceGolemSpawnEgg](https://github.com/user-attachments/assets/928dc5bb-5e1a-4c1d-a92c-309b8e397a9a)
+![ZombkenSpawnEgg](https://github.com/user-attachments/assets/87aa0be8-5f73-48a3-a97f-2505d820ff3e)
+![KnightlingSpawnEgg](https://github.com/user-attachments/assets/7616c6a0-401e-48d4-a430-0b6fd5c3639f)
+![ListenerSpawnEgg](https://github.com/user-attachments/assets/975858ae-55f0-4f3f-8942-cd18a249b89e)
+![LoggerSpawnEgg](https://github.com/user-attachments/assets/538aff43-f2f3-4405-836b-d1597817bf9c)
+![MoneyManSpawnEgg](https://github.com/user-attachments/assets/74cc0e12-4b94-459b-8c1a-f106825b7108)
+![NecromancerSpawnEgg](https://github.com/user-attachments/assets/7d309a9f-b2ea-478e-a000-a17ff0fcb667)
+![QuestTraderSpawnEgg](https://github.com/user-attachments/assets/3fd6dd17-c5f9-471a-873e-57eb1c6a94a2)
+![ScrapperSpawnEgg](https://github.com/user-attachments/assets/3d3bae55-466f-48fc-81bc-20748a5ff5f8)
+![ShopkeeperSpawnEgg](https://github.com/user-attachments/assets/750db759-30dd-4ce3-b600-63e65218d470)
+![SparkySpawnEgg](https://github.com/user-attachments/assets/ab72d6e0-1e5e-4463-bc75-23df6406a2a7)
+![TokenTraderSpawnEgg](https://github.com/user-attachments/assets/a6ba4018-5f52-4dc3-977e-df9b367a4f02)
+
 Currency
 
 ![CopperToken](https://github.com/user-attachments/assets/71902e4d-6d22-40b3-ba69-69b5b348f73e)
