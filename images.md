@@ -1,5 +1,25 @@
 ## Items:
 
+Currency
+
+![CopperToken](https://github.com/user-attachments/assets/71902e4d-6d22-40b3-ba69-69b5b348f73e)
+![IronToken](https://github.com/user-attachments/assets/a056b672-08e5-4100-9d6d-b5b62be61be1)
+![GoldToken](https://github.com/user-attachments/assets/38611ec4-5bcf-4443-93cc-604b57f75a40)
+![DiamondToken](https://github.com/user-attachments/assets/343bd597-b2ac-46ba-85a1-b711385968ff)
+![PlatinumToken](https://github.com/user-attachments/assets/289ca6f1-7042-4ad3-8499-f60b764aaaf0)
+
+![PMA1](https://github.com/user-attachments/assets/a1a84865-f609-49d8-857b-7ee92d84ba3d)
+![PMA5](https://github.com/user-attachments/assets/7903b464-40b1-4f0a-ab0f-c37a761fa0ff)
+![PMA10](https://github.com/user-attachments/assets/a01892ed-2fa7-49e2-8301-ee494a2b25ee)
+![PMA20](https://github.com/user-attachments/assets/85ba44bb-71c7-475f-a6df-d0bd613f5bac)
+![PMA50](https://github.com/user-attachments/assets/640fa861-0b1e-42ad-9cd9-8dd1a94030a4)
+![PMA100](https://github.com/user-attachments/assets/0707bc12-1f73-4ba1-86bc-2161cae9dd23)
+![PMA500](https://github.com/user-attachments/assets/9a099754-c655-4863-8de3-463216ce532e)
+
+![Bill1](https://github.com/user-attachments/assets/d0c4eacc-8fbf-4824-a728-db446c4d6f60)
+![Bill5](https://github.com/user-attachments/assets/1afd1931-8f31-44bf-9a95-2dce5e9e520d)
+![Bill10](https://github.com/user-attachments/assets/09134c4e-ec5a-4ad1-b54b-2aec4f24eabb)
+
 Ingots
 
 ![poke_radium_ingot](https://github.com/user-attachments/assets/53a75b18-e659-4b0e-801a-209b9bdb039b)
@@ -107,6 +127,7 @@ Quests:
 
 Misc Items:
 
+![RuinKey](https://github.com/user-attachments/assets/f1bc0edd-5af4-4ad8-b33c-d2f2ac52882b)
 ![poke_gps_module](https://github.com/user-attachments/assets/e86a7ee9-4449-47a6-9164-6b435c473780)
 ![poke_electric_component](https://github.com/user-attachments/assets/74fc7c8a-64ec-44e5-b227-588b7485a088)
 ![poke_receiver](https://github.com/user-attachments/assets/d5e4412f-b092-413f-99d9-a9e09033cd29)
@@ -316,6 +337,9 @@ Other:
 ![heart_new](https://github.com/user-attachments/assets/d579487f-a02f-4807-b80e-a10225154437)
 ![blank](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)
 ![pickaxe_break](https://github.com/user-attachments/assets/d1e653c0-4330-48e7-afc4-19c7eb52cb95)
+
+Pixel Sturctures
+
 ![EndGuardTowerPixel](https://github.com/user-attachments/assets/5343169a-ca09-4e79-b623-7efddc0a2fac)
 ![AbandonedShip](https://github.com/user-attachments/assets/ecb51b78-8302-4409-b89a-e3cc08226e4b)
 ![AbandonedSwampsite](https://github.com/user-attachments/assets/5c0cd2b8-4e6f-4b80-a03c-643778b68f99)
