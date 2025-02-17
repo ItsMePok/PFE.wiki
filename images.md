@@ -1,4 +1,6 @@
 ## Items:
+![CharredPoppy](https://github.com/user-attachments/assets/cce6ba2c-ab4a-4a24-a10f-573629138b25)
+![NecromancerCrown](https://github.com/user-attachments/assets/f4ee359f-7a23-44ba-8981-6c5bbdac1725)
 
 ![BanishedStar](https://github.com/user-attachments/assets/08783214-707d-4b2d-a217-01674ab56fb2)
 ![BanishedStarX2](https://github.com/user-attachments/assets/d78b3861-7b8d-441b-8e55-d47c402c9294)
