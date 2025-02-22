@@ -254,8 +254,10 @@ Quests:
 Misc Items:
 
 ![RuinKey](https://github.com/user-attachments/assets/f1bc0edd-5af4-4ad8-b33c-d2f2ac52882b)
+![ElectricComponent](https://github.com/user-attachments/assets/f95abb06-0436-484f-bc44-1a34ac7134a2)
+
+![Plastic](https://github.com/user-attachments/assets/0ec51e57-edf3-4416-8745-d120b393ec51)
 ![poke_gps_module](https://github.com/user-attachments/assets/e86a7ee9-4449-47a6-9164-6b435c473780)
-![poke_electric_component](https://github.com/user-attachments/assets/74fc7c8a-64ec-44e5-b227-588b7485a088)
 ![poke_receiver](https://github.com/user-attachments/assets/d5e4412f-b092-413f-99d9-a9e09033cd29)
 ![poke_red_button](https://github.com/user-attachments/assets/fc83789b-3243-493e-8d39-eef443cd0653)
 ![poke_magnet_core](https://github.com/user-attachments/assets/1f634ad3-89be-4c1b-a221-e0c713fe2aa2)
@@ -463,6 +465,7 @@ Other:
 ![heart_new](https://github.com/user-attachments/assets/d579487f-a02f-4807-b80e-a10225154437)
 ![blank](https://github.com/ItsMePok/PFE/assets/136857747/539f7ffa-6950-4eb0-9333-9a4bff3b15de)
 ![pickaxe_break](https://github.com/user-attachments/assets/d1e653c0-4330-48e7-afc4-19c7eb52cb95)
+![InteractAbility](https://github.com/user-attachments/assets/4ab38071-56d5-4e2e-b183-6258e6c7b4df)
 
 Pixel Sturctures
 
