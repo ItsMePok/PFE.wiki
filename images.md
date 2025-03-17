@@ -1,5 +1,13 @@
 ## Items:
 
+![upgrade_core](https://github.com/user-attachments/assets/39e7d999-c587-452b-b96d-56303d2c08e8)
+![capacity_core](https://github.com/user-attachments/assets/4cad10b4-b0cf-47d7-86a2-8da84875a267)
+![capacity_core_gs](https://github.com/user-attachments/assets/66047ae1-1399-424d-9441-b69490bf1e4b)
+![diamond_upgrade_core](https://github.com/user-attachments/assets/8a39a047-08e9-45b1-ad5e-4b67a9fe7f67)
+![platinum_upgrade_core](https://github.com/user-attachments/assets/d5057476-a069-4b94-bd4b-cd397ebb05bd)
+![repair_core](https://github.com/user-attachments/assets/7ba11f23-a5fc-4422-af28-869d8546ef25)
+![sundial_5](https://github.com/user-attachments/assets/d0155449-ca3c-42a0-97b9-3750cdd5e7a5)
+
 Cassettes:
 
 ![cassette_boss](https://github.com/user-attachments/assets/a16068d9-34fb-4375-9cfe-3f7208d8206c)
