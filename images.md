@@ -531,6 +531,11 @@ Ore Blocks:
 ![death_block](https://github.com/user-attachments/assets/af642063-35e7-4d6f-946b-81bc19c7dd98)
 ![radium block](https://github.com/user-attachments/assets/fe0ea111-53b9-4b17-afed-e5873cf4a3a7)
 ![nebula_block](https://github.com/user-attachments/assets/d7998150-2531-4071-91d8-5210c8bc5795)
+![onyx_block](https://github.com/user-attachments/assets/d595a27b-6189-4924-a042-aef7246a4e11)
+![holy_block](https://github.com/user-attachments/assets/e224e219-422c-4194-80cb-e6b05cab1f7d)
+![void_block](https://github.com/user-attachments/assets/752770c7-5d76-4fbc-92fb-ae88c4bde16d)
+![godly_block](https://github.com/user-attachments/assets/b316a5e9-61da-4d0a-bfa8-c1b57400c682)
+![hellish_block](https://github.com/user-attachments/assets/e79151cb-195a-40d2-8edc-70f9ace41403)
 
 Ores:
 
