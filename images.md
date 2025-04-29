@@ -745,3 +745,4 @@ Pixel Sturctures
 ![DesertVault](https://github.com/user-attachments/assets/34815cbb-7336-49bb-9ffc-adb812a142d1)
 ![GroveRock](https://github.com/user-attachments/assets/26f779d8-b1eb-4735-9809-2c92e026a93f)
 ![RuinedTower](https://github.com/user-attachments/assets/2eb92e8c-cea5-4abc-9c21-1bb37642558e)
+![Rarity](https://github.com/user-attachments/assets/dcfb5b71-f821-4bba-9e8e-0e5c924e18ca)
