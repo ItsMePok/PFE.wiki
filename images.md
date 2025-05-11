@@ -353,6 +353,8 @@ Ingots
 ![poke_medic_ingot](https://github.com/user-attachments/assets/43621ea1-5a1c-4853-93fd-1206f44ea315)
 ![poke_death_ingot](https://github.com/user-attachments/assets/f4818c7c-f8c9-4218-b546-70a6a439e4cb)
 ![poke_nebula_ingot](https://github.com/user-attachments/assets/21b0e1ab-de86-4f43-8618-453683820f4b)
+![1.2.94nebula_ingot](https://github.com/user-attachments/assets/0491e9df-4002-4d11-a4a8-dccee67f607c)
+
 ![poke_shade_ingot](https://github.com/user-attachments/assets/98da9682-eaf5-4bb5-932c-1c12295decc7)
 ![poke_galaxy_ingot](https://github.com/user-attachments/assets/894ed238-08fb-4fc7-8827-9313e596bf4f)
 ![poke_demonic_ingot](https://github.com/user-attachments/assets/2332c89f-38d6-4a08-944a-9421758259aa)
